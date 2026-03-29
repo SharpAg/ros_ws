@@ -1,0 +1,48 @@
+[0.216s] Invoking command in '/home/pi/ros_ws/build/microxrcedds_agent': /usr/bin/cmake /home/pi/ros_ws/src/micro_ros_agent -DUAGENT_ISOLATED_INSTALL=OFF -DUAGENT_USE_SYSTEM_FASTCDR=ON -DUAGENT_USE_SYSTEM_FASTDDS=ON -DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/microxrcedds_agent
+[1.190s] -- The C compiler identification is GNU 13.3.0
+[1.486s] -- Detecting C compiler ABI info
+[4.191s] -- Detecting C compiler ABI info - done
+[4.548s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.550s] -- Detecting C compile features
+[4.559s] -- Detecting C compile features - done
+[5.671s] -- The CXX compiler identification is GNU 13.3.0
+[6.044s] -- Detecting CXX compiler ABI info
+[7.873s] -- Detecting CXX compiler ABI info - done
+[8.018s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[8.022s] -- Detecting CXX compile features
+[8.029s] -- Detecting CXX compile features - done
+[8.305s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[9.908s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[9.932s] -- Found Threads: TRUE  
+[10.099s] -- Configuring done (9.8s)
+[10.149s] -- Generating done (0.0s)
+[10.172s] -- Build files have been written to: /home/pi/ros_ws/build/microxrcedds_agent
+[10.216s] Invoked command in '/home/pi/ros_ws/build/microxrcedds_agent' returned '0': /usr/bin/cmake /home/pi/ros_ws/src/micro_ros_agent -DUAGENT_ISOLATED_INSTALL=OFF -DUAGENT_USE_SYSTEM_FASTCDR=ON -DUAGENT_USE_SYSTEM_FASTDDS=ON -DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/microxrcedds_agent
+[10.240s] Invoking command in '/home/pi/ros_ws/build/microxrcedds_agent': /usr/bin/cmake --build /home/pi/ros_ws/build/microxrcedds_agent -- -j4 -l4
+[10.907s] [ 12%] [34m[1mCreating directories for 'uagent'[0m
+[11.108s] [ 25%] [34m[1mNo download step for 'uagent'[0m
+[11.429s] [ 37%] [34m[1mNo update step for 'uagent'[0m
+[11.857s] [ 50%] [34m[1mNo patch step for 'uagent'[0m
+[12.336s] [ 62%] [34m[1mPerforming configure step for 'uagent'[0m
+[12.499s] loading initial cache file /home/pi/ros_ws/build/microxrcedds_agent/uagent-prefix/tmp/uagent-cache-.cmake
+[12.577s] -- Setting build type to 'Release' as none was specified.
+[12.928s] -- Found TinyXML2: /usr/lib/aarch64-linux-gnu/cmake/tinyxml2
+[13.808s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[13.910s] -- Configuring done (1.4s)
+[14.106s] -- Generating done (0.2s)
+[14.136s] -- Build files have been written to: /home/pi/ros_ws/build/microxrcedds_agent
+[14.450s] [ 75%] [34m[1mPerforming build step for 'uagent'[0m
+[15.152s] [  2%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Agent.cpp.o[0m
+[15.251s] [  6%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/AgentInstance.cpp.o[0m
+[15.253s] [  6%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/processor/Processor.cpp.o[0m
+[15.268s] [  8%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Root.cpp.o[0m
+[114.011s] gmake[5]: *** [CMakeFiles/microxrcedds_agent.dir/build.make:76: CMakeFiles/microxrcedds_agent.dir/src/cpp/Agent.cpp.o] Interrupt
+[114.024s] gmake[5]: *** [CMakeFiles/microxrcedds_agent.dir/build.make:90: CMakeFiles/microxrcedds_agent.dir/src/cpp/AgentInstance.cpp.o] Interrupt
+[114.036s] gmake[5]: *** [CMakeFiles/microxrcedds_agent.dir/build.make:104: CMakeFiles/microxrcedds_agent.dir/src/cpp/Root.cpp.o] Interrupt
+[114.037s] gmake[5]: *** [CMakeFiles/microxrcedds_agent.dir/build.make:118: CMakeFiles/microxrcedds_agent.dir/src/cpp/processor/Processor.cpp.o] Interrupt
+[114.041s] gmake[4]: *** [CMakeFiles/Makefile2:85: CMakeFiles/microxrcedds_agent.dir/all] Interrupt
+[114.050s] gmake[3]: *** [Makefile:136: all] Interrupt
+[114.094s] gmake[2]: *** [CMakeFiles/uagent.dir/build.make:86: uagent-prefix/src/uagent-stamp/uagent-build] Interrupt
+[114.127s] gmake[1]: *** [CMakeFiles/Makefile2:83: CMakeFiles/uagent.dir/all] Interrupt
+[114.150s] gmake: *** [Makefile:91: all] Interrupt
+[114.159s] Invoked command in '/home/pi/ros_ws/build/microxrcedds_agent' returned '-2': /usr/bin/cmake --build /home/pi/ros_ws/build/microxrcedds_agent -- -j4 -l4

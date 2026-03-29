@@ -1,0 +1,4 @@
+Invoking command in '/home/pi/ros_ws/build/ldlidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/pi/ros_ws/src/ros2_app/src/ldlidar -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/ldlidar
+Invoked command in '/home/pi/ros_ws/build/ldlidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/pi/ros_ws/src/ros2_app/src/ldlidar -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/ldlidar
+Invoking command in '/home/pi/ros_ws/build/ldlidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/pi/ros_ws/build/ldlidar -- -j4 -l4
+Invoked command in '/home/pi/ros_ws/build/ldlidar' returned '-2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/pi/ros_ws/build/ldlidar -- -j4 -l4

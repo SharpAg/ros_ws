@@ -1,0 +1,6 @@
+Invoking command in '/home/pi/ros_ws/build/microxrcedds_agent': /usr/bin/cmake /home/pi/ros_ws/src/micro_ros_agent -DUAGENT_ISOLATED_INSTALL=OFF -DUAGENT_USE_SYSTEM_FASTCDR=ON -DUAGENT_USE_SYSTEM_FASTDDS=ON -DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/microxrcedds_agent
+Invoked command in '/home/pi/ros_ws/build/microxrcedds_agent' returned '0': /usr/bin/cmake /home/pi/ros_ws/src/micro_ros_agent -DUAGENT_ISOLATED_INSTALL=OFF -DUAGENT_USE_SYSTEM_FASTCDR=ON -DUAGENT_USE_SYSTEM_FASTDDS=ON -DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/microxrcedds_agent
+Invoking command in '/home/pi/ros_ws/build/microxrcedds_agent': /usr/bin/cmake --build /home/pi/ros_ws/build/microxrcedds_agent -- -j4 -l4
+Invoked command in '/home/pi/ros_ws/build/microxrcedds_agent' returned '0': /usr/bin/cmake --build /home/pi/ros_ws/build/microxrcedds_agent -- -j4 -l4
+Invoking command in '/home/pi/ros_ws/build/microxrcedds_agent': /usr/bin/cmake --install /home/pi/ros_ws/build/microxrcedds_agent
+Invoked command in '/home/pi/ros_ws/build/microxrcedds_agent' returned '0': /usr/bin/cmake --install /home/pi/ros_ws/build/microxrcedds_agent

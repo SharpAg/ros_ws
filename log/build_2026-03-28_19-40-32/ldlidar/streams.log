@@ -1,0 +1,41 @@
+[0.163s] Invoking command in '/home/pi/ros_ws/build/ldlidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/pi/ros_ws/src/ros2_app/src/ldlidar -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/ldlidar
+[2.665s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.666s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[2.667s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.667s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.668s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.669s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.708s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.729s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[3.297s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.847s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[4.262s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[4.943s] -- Added test 'copyright' to check source files copyright and LICENSE
+[4.973s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.978s] -- Configured cppcheck include dirs: /home/pi/ros_ws/src/ros2_app/src/ldlidar/include;/home/pi/ros_ws/src/ros2_app/src/ldlidar/../../../ldlidar_driver/include/core;/home/pi/ros_ws/src/ros2_app/src/ldlidar/../../../ldlidar_driver/include/dataprocess;/home/pi/ros_ws/src/ros2_app/src/ldlidar/../../../ldlidar_driver/include/filter;/home/pi/ros_ws/src/ros2_app/src/ldlidar/../../../ldlidar_driver/include/logger;/home/pi/ros_ws/src/ros2_app/src/ldlidar/../../../ldlidar_driver/include/networkcom;/home/pi/ros_ws/src/ros2_app/src/ldlidar/../../../ldlidar_driver/include/serialcom
+[4.979s] -- Configured cppcheck exclude dirs and/or files: 
+[4.995s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[4.996s] -- Configured cpplint exclude dirs and/or files: 
+[5.000s] -- Added test 'flake8' to check Python code syntax and style conventions
+[5.001s] -- Configured 'flake8' exclude dirs and/or files: 
+[5.014s] -- Added test 'lint_cmake' to check CMake code style
+[5.017s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[5.035s] -- Added test 'uncrustify' to check C / C++ code style
+[5.036s] -- Configured uncrustify additional arguments: 
+[5.044s] -- Added test 'xmllint' to check XML markup files
+[5.057s] -- Configuring done (4.8s)
+[5.199s] -- Generating done (0.1s)
+[5.259s] -- Build files have been written to: /home/pi/ros_ws/build/ldlidar
+[5.302s] Invoked command in '/home/pi/ros_ws/build/ldlidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/pi/ros_ws/src/ros2_app/src/ldlidar -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/ldlidar
+[5.312s] Invoking command in '/home/pi/ros_ws/build/ldlidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/pi/ros_ws/build/ldlidar -- -j4 -l4
+[5.896s] [ 12%] [32mBuilding CXX object CMakeFiles/ldlidar.dir/home/pi/ros_ws/src/ldlidar_driver/src/dataprocess/lipkg.cpp.o[0m
+[5.930s] [ 25%] [32mBuilding CXX object CMakeFiles/ldlidar.dir/src/ros2_node/main.cpp.o[0m
+[5.939s] [ 37%] [32mBuilding CXX object CMakeFiles/ldlidar.dir/home/pi/ros_ws/src/ldlidar_driver/src/core/ldlidar_driver.cpp.o[0m
+[5.965s] [ 50%] [32mBuilding CXX object CMakeFiles/ldlidar.dir/home/pi/ros_ws/src/ldlidar_driver/src/filter/tofbf.cpp.o[0m
+[16.078s] [ 62%] [32mBuilding CXX object CMakeFiles/ldlidar.dir/home/pi/ros_ws/src/ldlidar_driver/src/logger/log_module.cpp.o[0m
+[18.566s] [ 75%] [32mBuilding CXX object CMakeFiles/ldlidar.dir/home/pi/ros_ws/src/ldlidar_driver/src/networkcom/network_socket_interface_linux.cpp.o[0m
+[18.721s] [ 87%] [32mBuilding CXX object CMakeFiles/ldlidar.dir/home/pi/ros_ws/src/ldlidar_driver/src/serialcom/serial_interface_linux.cpp.o[0m
+[59.890s] gmake[2]: *** [CMakeFiles/ldlidar.dir/build.make:76: CMakeFiles/ldlidar.dir/src/ros2_node/main.cpp.o] Interrupt
+[59.891s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/ldlidar.dir/all] Interrupt
+[59.892s] gmake: *** [Makefile:146: all] Interrupt
+[59.960s] Invoked command in '/home/pi/ros_ws/build/ldlidar' returned '-2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/pi/ros_ws/build/ldlidar -- -j4 -l4

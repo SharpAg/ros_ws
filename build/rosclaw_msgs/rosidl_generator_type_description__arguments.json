@@ -1,0 +1,13 @@
+{
+  "package_name": "rosclaw_msgs",
+  "output_dir": "/home/pi/ros_ws/build/rosclaw_msgs/rosidl_generator_type_description/rosclaw_msgs",
+  "idl_tuples": [
+    "/home/pi/ros_ws/build/rosclaw_msgs/rosidl_adapter/rosclaw_msgs:msg/CapabilityManifest.idl",
+    "/home/pi/ros_ws/build/rosclaw_msgs/rosidl_adapter/rosclaw_msgs:srv/GetCapabilities.idl"
+  ],
+  "include_paths": [
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces",
+    "service_msgs:/opt/ros/jazzy/share/service_msgs"
+  ]
+}

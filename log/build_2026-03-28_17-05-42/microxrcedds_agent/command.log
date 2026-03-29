@@ -1,0 +1,1 @@
+Invoking command in '/home/pi/ros_ws/build/microxrcedds_agent': /usr/bin/cmake --build /home/pi/ros_ws/build/microxrcedds_agent -- -j4 -l4

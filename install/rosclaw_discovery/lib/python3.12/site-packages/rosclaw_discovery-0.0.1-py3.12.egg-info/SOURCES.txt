@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/PKG-INFO
+../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/SOURCES.txt
+../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/dependency_links.txt
+../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/entry_points.txt
+../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/requires.txt
+../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/top_level.txt
+../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/zip-safe
+resource/rosclaw_discovery
+rosclaw_discovery/__init__.py
+rosclaw_discovery/discovery_node.py

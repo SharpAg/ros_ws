@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+../../../../../build/rosclaw_agent/rosclaw_agent.egg-info/PKG-INFO
+../../../../../build/rosclaw_agent/rosclaw_agent.egg-info/SOURCES.txt
+../../../../../build/rosclaw_agent/rosclaw_agent.egg-info/dependency_links.txt
+../../../../../build/rosclaw_agent/rosclaw_agent.egg-info/entry_points.txt
+../../../../../build/rosclaw_agent/rosclaw_agent.egg-info/requires.txt
+../../../../../build/rosclaw_agent/rosclaw_agent.egg-info/top_level.txt
+../../../../../build/rosclaw_agent/rosclaw_agent.egg-info/zip-safe
+resource/rosclaw_agent
+rosclaw_agent/__init__.py
+rosclaw_agent/agent_node.py

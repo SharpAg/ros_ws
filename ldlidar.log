@@ -1,0 +1,27 @@
+[INFO] [launch]: All log files can be found below /home/pi/.ros/log/2026-03-29-13-40-44-656999-dachuang-10477
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [ldlidar-1]: process started with pid [10511]
+[INFO] [static_transform_publisher-2]: process started with pid [10512]
+[static_transform_publisher-2] [WARN] [1774762845.415078661] []: Old-style arguments are deprecated; see --help for new-style arguments
+[ldlidar-1] [INFO] [1774762845.487304512] [LD19]: LDLiDAR SDK Pack Version is: v3.0.6
+[ldlidar-1] [INFO] [1774762845.488151177] [LD19]: <product_name>: LDLiDAR_LD19
+[ldlidar-1] [INFO] [1774762845.488506853] [LD19]: <topic_name>: scan
+[ldlidar-1] [INFO] [1774762845.488582388] [LD19]: <frame_id>: base_laser
+[ldlidar-1] [INFO] [1774762845.488620832] [LD19]: <enable_serial_or_network_communication>: Enable serial
+[ldlidar-1] [INFO] [1774762845.488655646] [LD19]: <port_name>: /dev/ttyUSB0
+[ldlidar-1] [INFO] [1774762845.488687719] [LD19]: <port_baudrate>: 230400
+[ldlidar-1] [INFO] [1774762845.488723107] [LD19]: <server_ip>: 192.168.1.200
+[ldlidar-1] [INFO] [1774762845.488755032] [LD19]: <server_port>: 2000
+[ldlidar-1] [INFO] [1774762845.488784587] [LD19]: <laser_scan_dir>: Counterclockwise
+[ldlidar-1] [INFO] [1774762845.488816901] [LD19]: <enable_angle_crop_func>: false
+[ldlidar-1] [INFO] [1774762845.488847197] [LD19]: <angle_crop_min>: 135.000000
+[ldlidar-1] [INFO] [1774762845.488901510] [LD19]: <angle_crop_max>: 225.000000
+[ldlidar-1] [INFO] [1774762845.488937324] [LD19]: <measure_point_freq>: 4500
+[ldlidar-1] [INFO] [1774762845.502934324] [LD19]: ldlidar node start is success
+[ldlidar-1] [INFO] [1774762845.510204354] [LD19]: ldlidar communication is normal.
+[static_transform_publisher-2] [INFO] [1774762845.584757112] [base_link_to_base_laser_ld19]: Spinning until stopped - publishing transform
+[static_transform_publisher-2] translation: ('0.000000', '0.000000', '0.180000')
+[static_transform_publisher-2] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-2] from 'base_link' to 'base_laser'
+[ldlidar-1] [INFO] [1774762845.673576658] [LD19]: get ldlidar normal data and publish topic message.
+[ldlidar-1] [LDS][INFO][1774762845.502483520][Actual BaudRate reported:230400]

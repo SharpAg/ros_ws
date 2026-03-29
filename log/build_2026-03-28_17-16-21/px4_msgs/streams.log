@@ -1,0 +1,88 @@
+[0.155s] Invoking command in '/home/pi/ros_ws/build/px4_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/pi/ros_ws/src/px4_msgs -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/px4_msgs
+[1.756s] -- The C compiler identification is GNU 13.3.0
+[2.736s] -- The CXX compiler identification is GNU 13.3.0
+[2.937s] -- Detecting C compiler ABI info
+[3.857s] -- Detecting C compiler ABI info - done
+[3.971s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.975s] -- Detecting C compile features
+[3.981s] -- Detecting C compile features - done
+[5.106s] -- Detecting CXX compiler ABI info
+[6.214s] -- Detecting CXX compiler ABI info - done
+[6.336s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[6.339s] -- Detecting CXX compile features
+[6.345s] -- Detecting CXX compile features - done
+[6.445s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[8.288s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[10.100s] -- Found builtin_interfaces: 2.0.3 (/opt/ros/jazzy/share/builtin_interfaces/cmake)
+[10.994s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[11.261s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[11.402s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[11.728s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[12.072s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[12.427s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[54.308s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[65.320s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[70.214s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[70.324s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[71.992s] -- Found PythonExtra: /usr/bin/python3  
+[76.110s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[76.642s] -- Configuring done (76.4s)
+[82.429s] -- Generating done (4.5s)
+[82.886s] -- Build files have been written to: /home/pi/ros_ws/build/px4_msgs
+[83.002s] Invoked command in '/home/pi/ros_ws/build/px4_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/pi/ros_ws/src/px4_msgs -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/px4_msgs
+[83.007s] Invoking command in '/home/pi/ros_ws/build/px4_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/pi/ros_ws/build/px4_msgs -- -j4 -l4
+[91.928s] [  0%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[91.955s] [  0%] Built target ament_cmake_python_copy_px4_msgs
+[94.561s] running egg_info
+[94.569s] creating px4_msgs.egg-info
+[94.848s] writing px4_msgs.egg-info/PKG-INFO
+[94.850s] writing dependency_links to px4_msgs.egg-info/dependency_links.txt
+[94.853s] writing top-level names to px4_msgs.egg-info/top_level.txt
+[94.854s] writing manifest file 'px4_msgs.egg-info/SOURCES.txt'
+[95.650s] reading manifest file 'px4_msgs.egg-info/SOURCES.txt'
+[95.656s] writing manifest file 'px4_msgs.egg-info/SOURCES.txt'
+[95.951s] [  0%] Built target ament_cmake_python_build_px4_msgs_egg
+[196.338s] Traceback (most recent call last):
+[196.340s]   File "/opt/ros/jazzy/lib/rosidl_generator_type_description/rosidl_generator_type_description", line 50, in <module>
+[196.342s]     sys.exit(main())
+[196.343s]              ^^^^^^
+[196.344s]   File "/opt/ros/jazzy/lib/rosidl_generator_type_description/rosidl_generator_type_description", line 46, in main
+[196.345s]     generate_type_hash(args.generator_arguments_file)
+[196.347s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_generator_type_description/__init__.py", line 116, in generate_type_hash
+[196.348s]     idl_file = parse_idl_file(locator)
+[196.349s]                ^^^^^^^^^^^^^^^^^^^^^^^
+[196.351s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_parser/parser.py", line 64, in parse_idl_file
+[196.353s]     content = parse_idl_string(string, png_file=png_file)
+[196.354s]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[196.356s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_parser/parser.py", line 72, in parse_idl_string
+[196.357s]     tree = get_ast_from_idl_string(idl_string)
+[196.359s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[196.361s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_parser/parser.py", line 89, in get_ast_from_idl_string
+[196.362s]     return _parser.parse(idl_string)
+[196.364s]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+[196.365s]   File "/usr/lib/python3/dist-packages/lark/lark.py", line 658, in parse
+[196.367s]     return self.parser.parse(text, start=start, on_error=on_error)
+[196.369s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[196.370s]   File "/usr/lib/python3/dist-packages/lark/parser_frontends.py", line 104, in parse
+[196.371s]     return self.parser.parse(stream, chosen_start, **kw)
+[196.373s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[196.374s]   File "/usr/lib/python3/dist-packages/lark/parsers/earley.py", line 279, in parse
+[196.376s]     to_scan = self._parse(lexer, columns, to_scan, start_symbol)
+[196.377s]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[196.378s]   File "/usr/lib/python3/dist-packages/lark/parsers/xearley.py", line 152, in _parse
+[196.381s]     to_scan = scan(i, to_scan)
+[196.382s]               ^^^^^^^^^^^^^^^^
+[196.383s]   File "/usr/lib/python3/dist-packages/lark/parsers/xearley.py", line 58, in scan
+[196.384s]     for item in self.Set(to_scan):
+[196.385s]                 ^^^^^^^^^^^^^^^^^
+[196.387s]   File "/usr/lib/python3/dist-packages/lark/utils.py", line 343, in __init__
+[196.389s]     self.d = dict.fromkeys(items)
+[196.390s]              ^^^^^^^^^^^^^^^^^^^^
+[196.392s]   File "/usr/lib/python3/dist-packages/lark/parsers/earley_common.py", line 31, in __hash__
+[196.393s]     def __hash__(self):
+[196.394s] 
+[196.396s] KeyboardInterrupt
+[196.598s] gmake[2]: *** [CMakeFiles/px4_msgs__rosidl_generator_type_description.dir/build.make:563: rosidl_generator_type_description/px4_msgs/msg/ActionRequest.json] Interrupt
+[196.601s] gmake[1]: *** [CMakeFiles/Makefile2:215: CMakeFiles/px4_msgs__rosidl_generator_type_description.dir/all] Interrupt
+[196.603s] gmake: *** [Makefile:146: all] Interrupt
+[196.621s] Invoked command in '/home/pi/ros_ws/build/px4_msgs' returned '-2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/pi/ros_ws/build/px4_msgs -- -j4 -l4

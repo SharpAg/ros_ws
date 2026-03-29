@@ -1,0 +1,19 @@
+[9.527s] Invoking command in '/home/pi/ros_ws/src/radar_pkg': PYTHONPATH=/home/pi/ros_ws/build/radar_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/ros_ws/install/radar_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/radar_pkg build --build-base /home/pi/ros_ws/build/radar_pkg/build install --record /home/pi/ros_ws/build/radar_pkg/install.log --single-version-externally-managed install_data
+[12.083s] running egg_info
+[12.328s] writing ../../build/radar_pkg/radar_pkg.egg-info/PKG-INFO
+[12.332s] writing dependency_links to ../../build/radar_pkg/radar_pkg.egg-info/dependency_links.txt
+[12.363s] writing entry points to ../../build/radar_pkg/radar_pkg.egg-info/entry_points.txt
+[12.364s] writing requirements to ../../build/radar_pkg/radar_pkg.egg-info/requires.txt
+[12.366s] writing top-level names to ../../build/radar_pkg/radar_pkg.egg-info/top_level.txt
+[12.644s] reading manifest file '../../build/radar_pkg/radar_pkg.egg-info/SOURCES.txt'
+[12.660s] writing manifest file '../../build/radar_pkg/radar_pkg.egg-info/SOURCES.txt'
+[12.661s] running build
+[12.661s] running install
+[12.783s] running install_data
+[12.787s] running install_egg_info
+[13.580s] removing '/home/pi/ros_ws/install/radar_pkg/lib/python3.12/site-packages/radar_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[13.588s] Copying ../../build/radar_pkg/radar_pkg.egg-info to /home/pi/ros_ws/install/radar_pkg/lib/python3.12/site-packages/radar_pkg-0.0.0-py3.12.egg-info
+[13.626s] running install_scripts
+[16.689s] Installing radar_collision_warning script to /home/pi/ros_ws/install/radar_pkg/lib/radar_pkg
+[16.720s] writing list of installed files to '/home/pi/ros_ws/build/radar_pkg/install.log'
+[16.949s] Invoked command in '/home/pi/ros_ws/src/radar_pkg' returned '0': PYTHONPATH=/home/pi/ros_ws/build/radar_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/ros_ws/install/radar_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/radar_pkg build --build-base /home/pi/ros_ws/build/radar_pkg/build install --record /home/pi/ros_ws/build/radar_pkg/install.log --single-version-externally-managed install_data

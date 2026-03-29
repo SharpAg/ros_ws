@@ -1,0 +1,18 @@
+[0.070s] Invoking command in '/home/pi/ros_ws/build/microxrcedds_agent': /usr/bin/cmake /home/pi/ros_ws/src/micro_ros_agent -DCMAKE_BUILD_TYPE=Release -DUAGENT_ISOLATED_INSTALL=OFF -DUAGENT_USE_SYSTEM_FASTCDR=ON -DUAGENT_USE_SYSTEM_FASTDDS=ON -DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/microxrcedds_agent
+[0.209s] -- Found TinyXML2: /usr/lib/aarch64-linux-gnu/cmake/tinyxml2
+[0.316s] -- Configuring done (0.2s)
+[0.427s] -- Generating done (0.1s)
+[0.481s] -- Build files have been written to: /home/pi/ros_ws/build/microxrcedds_agent
+[0.496s] Invoked command in '/home/pi/ros_ws/build/microxrcedds_agent' returned '0': /usr/bin/cmake /home/pi/ros_ws/src/micro_ros_agent -DCMAKE_BUILD_TYPE=Release -DUAGENT_ISOLATED_INSTALL=OFF -DUAGENT_USE_SYSTEM_FASTCDR=ON -DUAGENT_USE_SYSTEM_FASTDDS=ON -DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/microxrcedds_agent
+[0.501s] Invoking command in '/home/pi/ros_ws/build/microxrcedds_agent': /usr/bin/cmake --build /home/pi/ros_ws/build/microxrcedds_agent -- -j4 -l4
+[0.831s] [  2%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Agent.cpp.o[0m
+[0.865s] [  4%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/processor/Processor.cpp.o[0m
+[0.901s] [  6%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/AgentInstance.cpp.o[0m
+[0.907s] [  8%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Root.cpp.o[0m
+[18.789s] gmake[2]: *** [CMakeFiles/microxrcedds_agent.dir/build.make:76: CMakeFiles/microxrcedds_agent.dir/src/cpp/Agent.cpp.o] Interrupt
+[18.796s] gmake[2]: *** [CMakeFiles/microxrcedds_agent.dir/build.make:104: CMakeFiles/microxrcedds_agent.dir/src/cpp/Root.cpp.o] Interrupt
+[18.800s] gmake[2]: *** [CMakeFiles/microxrcedds_agent.dir/build.make:118: CMakeFiles/microxrcedds_agent.dir/src/cpp/processor/Processor.cpp.o] Interrupt
+[18.807s] gmake[2]: *** [CMakeFiles/microxrcedds_agent.dir/build.make:90: CMakeFiles/microxrcedds_agent.dir/src/cpp/AgentInstance.cpp.o] Interrupt
+[18.823s] gmake[1]: *** [CMakeFiles/Makefile2:85: CMakeFiles/microxrcedds_agent.dir/all] Interrupt
+[18.830s] gmake: *** [Makefile:136: all] Interrupt
+[18.926s] Invoked command in '/home/pi/ros_ws/build/microxrcedds_agent' returned '-2': /usr/bin/cmake --build /home/pi/ros_ws/build/microxrcedds_agent -- -j4 -l4

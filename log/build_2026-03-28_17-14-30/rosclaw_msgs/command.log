@@ -1,0 +1,1 @@
+Invoking command in '/home/pi/ros_ws/build/rosclaw_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/pi/ros_ws/src/rosclaw/ros2_ws/src/rosclaw_msgs -DCMAKE_BUILD_TYPE=Release -j1 -DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/rosclaw_msgs

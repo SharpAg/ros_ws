@@ -1,0 +1,3 @@
+[0.213s] Invoking command in '/home/pi/ros_ws/build/ldlidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/pi/ros_ws/src/ros2_app/src/ldlidar -DCMAKE_BUILD_TYPE=Release -j1 -DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/ldlidar
+[0.493s] [0mCMake Error: Unknown argument -j1[0m
+[0.494s] [0mCMake Error: Run 'cmake --help' for all supported options.[0m

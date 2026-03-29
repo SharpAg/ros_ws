@@ -1,0 +1,4 @@
+[0.275s] Invoking command in '/home/pi/ros_ws/build/px4_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/pi/ros_ws/src/px4_msgs -DCMAKE_BUILD_TYPE=Release -j1 -DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/px4_msgs
+[0.638s] [0mCMake Error: Unknown argument -j1[0m
+[0.639s] [0mCMake Error: Run 'cmake --help' for all supported options.[0m
+[0.688s] Invoked command in '/home/pi/ros_ws/build/px4_msgs' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/pi/ros_ws/src/px4_msgs -DCMAKE_BUILD_TYPE=Release -j1 -DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/px4_msgs

@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: rosclaw-agent
+Version: 0.0.1
+Summary: ROS2 agent node for cloud/remote WebRTC bridge (Mode C)
+Maintainer: PlaiPin
+Maintainer-email: team@plaipin.com
+License: Apache-2.0

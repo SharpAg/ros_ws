@@ -1,0 +1,38 @@
+[0.234s] Invoking command in '/home/pi/ros_ws/build/ldlidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/ros_ws/install/rosclaw_discovery:/home/pi/ros_ws/install/rosclaw_agent:/home/pi/ros_ws/install/radar_pkg:/opt/ros/jazzy /usr/bin/cmake --build /home/pi/ros_ws/build/ldlidar -- -j4 -l4
+[3.659s] [100%] Built target ldlidar
+[3.661s] Invoked command in '/home/pi/ros_ws/build/ldlidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/ros_ws/install/rosclaw_discovery:/home/pi/ros_ws/install/rosclaw_agent:/home/pi/ros_ws/install/radar_pkg:/opt/ros/jazzy /usr/bin/cmake --build /home/pi/ros_ws/build/ldlidar -- -j4 -l4
+[3.828s] Invoking command in '/home/pi/ros_ws/build/ldlidar': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/ros_ws/install/rosclaw_discovery:/home/pi/ros_ws/install/rosclaw_agent:/home/pi/ros_ws/install/radar_pkg:/opt/ros/jazzy /usr/bin/cmake --install /home/pi/ros_ws/build/ldlidar
+[6.131s] -- Install configuration: ""
+[6.132s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/lib/ldlidar/ldlidar
+[6.132s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch
+[6.133s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/ld06.launch.py
+[6.133s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/stl06n.launch.py
+[6.134s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/stl26.launch.py
+[6.134s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/viewer_stl26.launch.py
+[6.135s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/stl06p.launch.py
+[6.136s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/ld19.launch.py
+[6.136s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/viewer_ld06.launch.py
+[6.137s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/viewer_stl06p.launch.py
+[6.137s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/viewer_stl27l.launch.py
+[6.138s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/stl27l.launch.py
+[6.138s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/viewer_ld19.launch.py
+[6.139s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/viewer_stl06n.launch.py
+[6.139s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//rviz2
+[6.140s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//rviz2/ldlidar.rviz
+[6.142s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ament_index/resource_index/package_run_dependencies/ldlidar
+[6.142s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ament_index/resource_index/parent_prefix_path/ldlidar
+[6.143s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/environment/ament_prefix_path.sh
+[6.145s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/environment/ament_prefix_path.dsv
+[6.145s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/environment/path.sh
+[6.146s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/environment/path.dsv
+[6.146s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/local_setup.bash
+[6.146s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/local_setup.sh
+[6.147s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/local_setup.zsh
+[6.147s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/local_setup.dsv
+[6.148s] -- Installing: /home/pi/ros_ws/install/ldlidar/share/ldlidar/package.dsv
+[6.148s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ament_index/resource_index/packages/ldlidar
+[6.149s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/cmake/ldlidarConfig.cmake
+[6.149s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/cmake/ldlidarConfig-version.cmake
+[6.149s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/package.xml
+[6.150s] -- Up-to-date: /home/pi/ros_ws/install/ldlidar/lib/ldlidar/radar_collision_warning.py
+[6.170s] Invoked command in '/home/pi/ros_ws/build/ldlidar' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/pi/ros_ws/install/rosclaw_discovery:/home/pi/ros_ws/install/rosclaw_agent:/home/pi/ros_ws/install/radar_pkg:/opt/ros/jazzy /usr/bin/cmake --install /home/pi/ros_ws/build/ldlidar

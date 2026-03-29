@@ -1,0 +1,2 @@
+[console_scripts]
+radar_collision_warning = radar_pkg.radar_collision_warning:main

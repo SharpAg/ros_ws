@@ -1,0 +1,6 @@
+Invoking command in '/home/pi/ros_ws/build/rosclaw_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/pi/ros_ws/src/rosclaw/ros2_ws/src/rosclaw_msgs -DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/rosclaw_msgs
+Invoked command in '/home/pi/ros_ws/build/rosclaw_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/pi/ros_ws/src/rosclaw/ros2_ws/src/rosclaw_msgs -DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/rosclaw_msgs
+Invoking command in '/home/pi/ros_ws/build/rosclaw_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/pi/ros_ws/build/rosclaw_msgs -- -j4 -l4
+Invoked command in '/home/pi/ros_ws/build/rosclaw_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/pi/ros_ws/build/rosclaw_msgs -- -j4 -l4
+Invoking command in '/home/pi/ros_ws/build/rosclaw_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/pi/ros_ws/build/rosclaw_msgs
+Invoked command in '/home/pi/ros_ws/build/rosclaw_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/pi/ros_ws/build/rosclaw_msgs

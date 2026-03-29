@@ -1,0 +1,3 @@
+gmake[2]: *** [CMakeFiles/ldlidar.dir/build.make:76: CMakeFiles/ldlidar.dir/src/ros2_node/main.cpp.o] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/ldlidar.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt

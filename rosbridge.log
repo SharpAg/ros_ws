@@ -1,0 +1,105 @@
+[INFO] [launch]: All log files can be found below /home/pi/.ros/log/2026-03-29-13-40-44-654568-dachuang-10475
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [rosbridge_websocket-1]: process started with pid [10542]
+[INFO] [rosapi_node-2]: process started with pid [10543]
+[rosbridge_websocket-1] [INFO] [1774762849.492427339] [rosbridge_websocket]: Rosbridge WebSocket server started on port 8080
+[rosbridge_websocket-1] [INFO] [1774762879.208054759] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762879.211249626] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762879.215259066] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762879.309839265] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762885.892352718] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762885.895274480] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762885.899417510] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762885.949625555] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762887.982697046] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762887.985902654] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762887.990165143] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762888.027731901] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762890.057654900] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762890.060854434] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762890.065036092] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762890.106701139] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762892.116757867] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762892.120272819] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762892.123925249] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762892.161975716] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762894.198314631] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762894.202651544] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762894.206816573] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762894.243747622] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762896.280746362] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762896.284692562] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762896.289698256] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762896.325990209] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762898.352181145] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762898.356140456] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762898.362023461] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762898.401123475] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762900.423483938] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762900.426445292] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762900.430640505] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762900.469502358] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762902.489121118] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762902.492475741] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762902.496414330] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762902.533798607] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762904.554846934] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762904.559562338] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762904.563207305] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762904.599380741] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762906.616702001] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762906.620681367] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762906.624280446] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762906.661763979] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762908.674417159] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762908.678573891] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762908.682570553] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762908.721361443] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762910.744619985] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762910.748172213] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762910.751664258] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762910.790068341] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762912.813753032] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762912.818412714] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762912.822111643] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762912.859117538] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762914.871931392] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762914.875850852] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762914.879623019] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762914.913568118] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762916.937980496] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762916.941498558] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762916.946090576] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762916.983040841] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762918.996479331] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762918.999743436] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762919.004301640] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762919.042051830] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762921.063199642] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762921.067463686] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762921.070698366] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762921.107365860] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762923.136852627] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762923.140017476] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762923.144195133] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762923.180987549] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762925.193734588] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762925.197427535] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762925.201468603] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762925.237777364] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762927.262450308] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762927.266139274] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762927.269894867] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762927.306671393] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762929.330399521] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762929.333816993] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762929.338010057] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762929.375899778] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762931.390348940] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762931.393940556] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762931.397779332] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762931.435176213] [rosbridge_websocket]: Client disconnected. 0 clients total.
+[rosbridge_websocket-1] [INFO] [1774762933.449007088] [rosbridge_websocket]: Calling services in new thread
+[rosbridge_websocket-1] [INFO] [1774762933.452347247] [rosbridge_websocket]: Sending action goals in new thread
+[rosbridge_websocket-1] [INFO] [1774762933.455963436] [rosbridge_websocket]: Client connected. 1 clients total.
+[rosbridge_websocket-1] [INFO] [1774762933.491880427] [rosbridge_websocket]: Client disconnected. 0 clients total.

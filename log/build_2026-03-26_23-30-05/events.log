@@ -1,0 +1,546 @@
+[0.000000] (-) TimerEvent: {}
+[0.001782] (ldlidar) JobQueued: {'identifier': 'ldlidar', 'dependencies': OrderedDict()}
+[0.001934] (radar_pkg) JobQueued: {'identifier': 'radar_pkg', 'dependencies': OrderedDict()}
+[0.002022] (rosclaw_agent) JobQueued: {'identifier': 'rosclaw_agent', 'dependencies': OrderedDict()}
+[0.002100] (rosclaw_msgs) JobQueued: {'identifier': 'rosclaw_msgs', 'dependencies': OrderedDict()}
+[0.002177] (rosclaw_discovery) JobQueued: {'identifier': 'rosclaw_discovery', 'dependencies': OrderedDict({'rosclaw_msgs': '/home/pi/ros_ws/install/rosclaw_msgs'})}
+[0.002271] (rosclaw_msgs) JobStarted: {'identifier': 'rosclaw_msgs'}
+[0.036510] (ldlidar) JobStarted: {'identifier': 'ldlidar'}
+[0.062320] (radar_pkg) JobStarted: {'identifier': 'radar_pkg'}
+[0.103563] (-) TimerEvent: {}
+[0.127509] (rosclaw_agent) JobStarted: {'identifier': 'rosclaw_agent'}
+[0.205051] (-) TimerEvent: {}
+[0.211490] (rosclaw_msgs) JobProgress: {'identifier': 'rosclaw_msgs', 'progress': 'cmake'}
+[0.217444] (rosclaw_msgs) JobProgress: {'identifier': 'rosclaw_msgs', 'progress': 'build'}
+[0.222823] (rosclaw_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/pi/ros_ws/build/rosclaw_msgs', '--', '-j4', '-l4'], 'cwd': '/home/pi/ros_ws/build/rosclaw_msgs', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'pi', 'SSH_CLIENT': '192.168.137.1 61946 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/pi/ros_ws/install/rosclaw_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/pi', 'OLDPWD': '/home/pi/ros_ws', 'SSH_TTY': '/dev/pts/1', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/pi/ros_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'pi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '8', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/pi/ros_ws/install/rosclaw_discovery:/home/pi/ros_ws/install/rosclaw_msgs:/home/pi/ros_ws/install/rosclaw_agent:/home/pi/ros_ws/install/radar_pkg:/home/pi/ros_ws/install/ldlidar:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/pi/ros_ws/build/rosclaw_msgs', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.137.1 61946 192.168.137.100 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_agent/lib/python3.12/site-packages:/home/pi/ros_ws/install/radar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/pi/ros_ws/install/rosclaw_msgs:/home/pi/ros_ws/install/ldlidar:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/pi/ros_ws/install/rosclaw_discovery:/home/pi/ros_ws/install/rosclaw_agent:/home/pi/ros_ws/install/radar_pkg:/opt/ros/jazzy'}), 'shell': False}
+[0.251074] (ldlidar) JobProgress: {'identifier': 'ldlidar', 'progress': 'cmake'}
+[0.256765] (ldlidar) JobProgress: {'identifier': 'ldlidar', 'progress': 'build'}
+[0.264663] (ldlidar) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/pi/ros_ws/build/ldlidar', '--', '-j4', '-l4'], 'cwd': '/home/pi/ros_ws/build/ldlidar', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'pi', 'SSH_CLIENT': '192.168.137.1 61946 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/pi/ros_ws/install/rosclaw_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/pi', 'OLDPWD': '/home/pi/ros_ws', 'SSH_TTY': '/dev/pts/1', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/pi/ros_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'pi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '8', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/pi/ros_ws/install/rosclaw_discovery:/home/pi/ros_ws/install/rosclaw_msgs:/home/pi/ros_ws/install/rosclaw_agent:/home/pi/ros_ws/install/radar_pkg:/home/pi/ros_ws/install/ldlidar:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/pi/ros_ws/build/ldlidar', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.137.1 61946 192.168.137.100 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_agent/lib/python3.12/site-packages:/home/pi/ros_ws/install/radar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/pi/ros_ws/install/rosclaw_msgs:/home/pi/ros_ws/install/ldlidar:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/pi/ros_ws/install/rosclaw_discovery:/home/pi/ros_ws/install/rosclaw_agent:/home/pi/ros_ws/install/radar_pkg:/opt/ros/jazzy'}), 'shell': False}
+[0.305344] (-) TimerEvent: {}
+[0.409026] (-) TimerEvent: {}
+[0.511458] (-) TimerEvent: {}
+[0.612913] (-) TimerEvent: {}
+[0.714992] (-) TimerEvent: {}
+[0.818986] (-) TimerEvent: {}
+[0.920310] (-) TimerEvent: {}
+[1.023991] (-) TimerEvent: {}
+[1.131137] (-) TimerEvent: {}
+[1.232850] (-) TimerEvent: {}
+[1.336982] (-) TimerEvent: {}
+[1.441284] (-) TimerEvent: {}
+[1.544460] (-) TimerEvent: {}
+[1.648972] (-) TimerEvent: {}
+[1.754499] (-) TimerEvent: {}
+[1.860196] (-) TimerEvent: {}
+[1.964984] (-) TimerEvent: {}
+[2.068179] (-) TimerEvent: {}
+[2.172450] (-) TimerEvent: {}
+[2.277027] (-) TimerEvent: {}
+[2.382127] (-) TimerEvent: {}
+[2.488090] (-) TimerEvent: {}
+[2.588988] (-) TimerEvent: {}
+[2.692962] (-) TimerEvent: {}
+[2.794348] (-) TimerEvent: {}
+[2.896074] (-) TimerEvent: {}
+[2.999929] (-) TimerEvent: {}
+[3.102100] (-) TimerEvent: {}
+[3.204453] (-) TimerEvent: {}
+[3.305997] (-) TimerEvent: {}
+[3.408852] (-) TimerEvent: {}
+[3.520939] (-) TimerEvent: {}
+[3.624194] (-) TimerEvent: {}
+[3.630326] (rosclaw_msgs) StdoutLine: {'line': b'[  2%] Built target rosclaw_msgs__rosidl_generator_type_description\n'}
+[3.637981] (rosclaw_msgs) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_copy_rosclaw_msgs\n'}
+[3.641917] (rosclaw_msgs) StdoutLine: {'line': b'[  4%] Built target rosclaw_msgs__cpp\n'}
+[3.648346] (rosclaw_msgs) StdoutLine: {'line': b'[ 22%] Built target rosclaw_msgs__rosidl_generator_c\n'}
+[3.649815] (rosclaw_msgs) StdoutLine: {'line': b'[ 31%] Built target rosclaw_msgs__rosidl_typesupport_c\n'}
+[3.654849] (rosclaw_msgs) StdoutLine: {'line': b'[ 40%] Built target rosclaw_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[3.656308] (rosclaw_msgs) StdoutLine: {'line': b'[ 50%] Built target rosclaw_msgs__rosidl_typesupport_introspection_c\n'}
+[3.678549] (rosclaw_msgs) StdoutLine: {'line': b'[ 59%] Built target rosclaw_msgs__rosidl_typesupport_introspection_cpp\n'}
+[3.680064] (rosclaw_msgs) StdoutLine: {'line': b'[ 68%] Built target rosclaw_msgs__rosidl_typesupport_cpp\n'}
+[3.685198] (rosclaw_msgs) StdoutLine: {'line': b'[ 77%] Built target rosclaw_msgs__rosidl_typesupport_fastrtps_c\n'}
+[3.689511] (rosclaw_msgs) StdoutLine: {'line': b'[ 77%] Built target rosclaw_msgs\n'}
+[3.691878] (rosclaw_msgs) StdoutLine: {'line': b'[ 79%] Built target rosclaw_msgs__py\n'}
+[3.693056] (rosclaw_msgs) StdoutLine: {'line': b'[ 86%] Built target rosclaw_msgs__rosidl_generator_py\n'}
+[3.694522] (ldlidar) StdoutLine: {'line': b'[100%] Built target ldlidar\n'}
+[3.696185] (ldlidar) CommandEnded: {'returncode': 0}
+[3.698600] (ldlidar) JobProgress: {'identifier': 'ldlidar', 'progress': 'install'}
+[3.726038] (-) TimerEvent: {}
+[3.830500] (-) TimerEvent: {}
+[3.862571] (ldlidar) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/pi/ros_ws/build/ldlidar'], 'cwd': '/home/pi/ros_ws/build/ldlidar', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'pi', 'SSH_CLIENT': '192.168.137.1 61946 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/pi/ros_ws/install/rosclaw_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/pi', 'OLDPWD': '/home/pi/ros_ws', 'SSH_TTY': '/dev/pts/1', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/pi/ros_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'pi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '8', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/pi/ros_ws/install/rosclaw_discovery:/home/pi/ros_ws/install/rosclaw_msgs:/home/pi/ros_ws/install/rosclaw_agent:/home/pi/ros_ws/install/radar_pkg:/home/pi/ros_ws/install/ldlidar:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/pi/ros_ws/build/ldlidar', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.137.1 61946 192.168.137.100 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_agent/lib/python3.12/site-packages:/home/pi/ros_ws/install/radar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/pi/ros_ws/install/rosclaw_msgs:/home/pi/ros_ws/install/ldlidar:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/pi/ros_ws/install/rosclaw_discovery:/home/pi/ros_ws/install/rosclaw_agent:/home/pi/ros_ws/install/radar_pkg:/opt/ros/jazzy'}), 'shell': False}
+[3.933234] (rosclaw_msgs) StdoutLine: {'line': b'[ 90%] Built target rosclaw_msgs_s__rosidl_typesupport_introspection_c\n'}
+[3.934840] (-) TimerEvent: {}
+[3.993679] (rosclaw_msgs) StdoutLine: {'line': b'[ 95%] Built target rosclaw_msgs_s__rosidl_typesupport_c\n'}
+[4.000173] (rosclaw_msgs) StdoutLine: {'line': b'[100%] Built target rosclaw_msgs_s__rosidl_typesupport_fastrtps_c\n'}
+[4.038010] (-) TimerEvent: {}
+[4.139296] (-) TimerEvent: {}
+[4.240682] (-) TimerEvent: {}
+[4.342027] (-) TimerEvent: {}
+[4.376095] (rosclaw_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[4.443000] (-) TimerEvent: {}
+[4.555300] (-) TimerEvent: {}
+[4.658046] (-) TimerEvent: {}
+[4.688091] (rosclaw_msgs) StdoutLine: {'line': b'writing rosclaw_msgs.egg-info/PKG-INFO\n'}
+[4.690240] (rosclaw_msgs) StdoutLine: {'line': b'writing dependency_links to rosclaw_msgs.egg-info/dependency_links.txt\n'}
+[4.693287] (rosclaw_msgs) StdoutLine: {'line': b'writing top-level names to rosclaw_msgs.egg-info/top_level.txt\n'}
+[4.758315] (-) TimerEvent: {}
+[4.859871] (-) TimerEvent: {}
+[4.961987] (-) TimerEvent: {}
+[5.063327] (-) TimerEvent: {}
+[5.164669] (-) TimerEvent: {}
+[5.266026] (-) TimerEvent: {}
+[5.367945] (-) TimerEvent: {}
+[5.469245] (-) TimerEvent: {}
+[5.516298] (rosclaw_msgs) StdoutLine: {'line': b"reading manifest file 'rosclaw_msgs.egg-info/SOURCES.txt'\n"}
+[5.524700] (rosclaw_msgs) StdoutLine: {'line': b"writing manifest file 'rosclaw_msgs.egg-info/SOURCES.txt'\n"}
+[5.573965] (-) TimerEvent: {}
+[5.676221] (-) TimerEvent: {}
+[5.777675] (-) TimerEvent: {}
+[5.781032] (rosclaw_msgs) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_rosclaw_msgs_egg\n'}
+[5.877916] (-) TimerEvent: {}
+[5.978598] (-) TimerEvent: {}
+[6.079490] (-) TimerEvent: {}
+[6.166218] (ldlidar) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.167864] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/lib/ldlidar/ldlidar\n'}
+[6.168426] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch\n'}
+[6.168976] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/ld06.launch.py\n'}
+[6.169560] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/stl06n.launch.py\n'}
+[6.170119] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/stl26.launch.py\n'}
+[6.170575] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/viewer_stl26.launch.py\n'}
+[6.171103] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/stl06p.launch.py\n'}
+[6.171607] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/ld19.launch.py\n'}
+[6.172350] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/viewer_ld06.launch.py\n'}
+[6.172886] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/viewer_stl06p.launch.py\n'}
+[6.173378] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/viewer_stl27l.launch.py\n'}
+[6.173874] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/stl27l.launch.py\n'}
+[6.174360] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/viewer_ld19.launch.py\n'}
+[6.174842] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//launch/viewer_stl06n.launch.py\n'}
+[6.175325] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//rviz2\n'}
+[6.175926] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar//rviz2/ldlidar.rviz\n'}
+[6.176533] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ament_index/resource_index/package_run_dependencies/ldlidar\n'}
+[6.178400] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ament_index/resource_index/parent_prefix_path/ldlidar\n'}
+[6.178975] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/environment/ament_prefix_path.sh\n'}
+[6.179448] (-) TimerEvent: {}
+[6.179973] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/environment/ament_prefix_path.dsv\n'}
+[6.181263] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/environment/path.sh\n'}
+[6.181868] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/environment/path.dsv\n'}
+[6.182297] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/local_setup.bash\n'}
+[6.182687] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/local_setup.sh\n'}
+[6.183119] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/local_setup.zsh\n'}
+[6.183525] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/local_setup.dsv\n'}
+[6.183956] (ldlidar) StdoutLine: {'line': b'-- Installing: /home/pi/ros_ws/install/ldlidar/share/ldlidar/package.dsv\n'}
+[6.184360] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ament_index/resource_index/packages/ldlidar\n'}
+[6.184768] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/cmake/ldlidarConfig.cmake\n'}
+[6.185199] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/cmake/ldlidarConfig-version.cmake\n'}
+[6.185591] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/share/ldlidar/package.xml\n'}
+[6.186030] (ldlidar) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/ldlidar/lib/ldlidar/radar_collision_warning.py\n'}
+[6.193590] (rosclaw_msgs) CommandEnded: {'returncode': 0}
+[6.196519] (rosclaw_msgs) JobProgress: {'identifier': 'rosclaw_msgs', 'progress': 'install'}
+[6.197761] (rosclaw_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/pi/ros_ws/build/rosclaw_msgs'], 'cwd': '/home/pi/ros_ws/build/rosclaw_msgs', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'pi', 'SSH_CLIENT': '192.168.137.1 61946 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/pi/ros_ws/install/rosclaw_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/pi', 'OLDPWD': '/home/pi/ros_ws', 'SSH_TTY': '/dev/pts/1', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/pi/ros_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'pi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '8', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/pi/ros_ws/install/rosclaw_discovery:/home/pi/ros_ws/install/rosclaw_msgs:/home/pi/ros_ws/install/rosclaw_agent:/home/pi/ros_ws/install/radar_pkg:/home/pi/ros_ws/install/ldlidar:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/pi/ros_ws/build/rosclaw_msgs', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.137.1 61946 192.168.137.100 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_agent/lib/python3.12/site-packages:/home/pi/ros_ws/install/radar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/pi/ros_ws/install/rosclaw_msgs:/home/pi/ros_ws/install/ldlidar:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/pi/ros_ws/install/rosclaw_discovery:/home/pi/ros_ws/install/rosclaw_agent:/home/pi/ros_ws/install/radar_pkg:/opt/ros/jazzy'}), 'shell': False}
+[6.205111] (ldlidar) CommandEnded: {'returncode': 0}
+[6.279844] (-) TimerEvent: {}
+[6.373248] (ldlidar) JobEnded: {'identifier': 'ldlidar', 'rc': 0}
+[6.390875] (-) TimerEvent: {}
+[6.391877] (rosclaw_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[6.396342] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/ament_index/resource_index/rosidl_interfaces/rosclaw_msgs\n'}
+[6.397606] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/msg/CapabilityManifest.json\n'}
+[6.398849] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/srv/GetCapabilities.json\n'}
+[6.400074] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs\n'}
+[6.401305] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg\n'}
+[6.405179] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/capability_manifest.h\n'}
+[6.406415] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail\n'}
+[6.408904] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__description.c\n'}
+[6.410225] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__struct.h\n'}
+[6.412361] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__functions.h\n'}
+[6.413579] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__type_support.h\n'}
+[6.420975] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__functions.c\n'}
+[6.426237] (rosclaw_msgs) StdoutLine: {'line': b'-- Installing: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__type_support.c\n'}
+[6.427471] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[6.428678] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv\n'}
+[6.435643] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail\n'}
+[6.438257] (rosclaw_msgs) StdoutLine: {'line': b'-- Installing: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__type_support.c\n'}
+[6.439612] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__functions.c\n'}
+[6.441036] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__description.c\n'}
+[6.442296] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__struct.h\n'}
+[6.443538] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__functions.h\n'}
+[6.445044] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__type_support.h\n'}
+[6.446179] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/get_capabilities.h\n'}
+[6.447330] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/environment/library_path.sh\n'}
+[6.448467] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/environment/library_path.dsv\n'}
+[6.449887] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/librosclaw_msgs__rosidl_generator_c.so\n'}
+[6.451073] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs\n'}
+[6.452170] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg\n'}
+[6.453549] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail\n'}
+[6.454773] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__rosidl_typesupport_fastrtps_c.h\n'}
+[6.456285] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[6.457562] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv\n'}
+[6.458955] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail\n'}
+[6.460302] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__rosidl_typesupport_fastrtps_c.h\n'}
+[6.461833] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/librosclaw_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[6.463050] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs\n'}
+[6.464388] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg\n'}
+[6.465567] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[6.466874] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail\n'}
+[6.468236] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__builder.hpp\n'}
+[6.469618] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__struct.hpp\n'}
+[6.470936] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__traits.hpp\n'}
+[6.472187] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__type_support.hpp\n'}
+[6.473659] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/capability_manifest.hpp\n'}
+[6.475183] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv\n'}
+[6.476538] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail\n'}
+[6.477837] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__builder.hpp\n'}
+[6.479138] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__type_support.hpp\n'}
+[6.480546] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__struct.hpp\n'}
+[6.481861] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__traits.hpp\n'}
+[6.483170] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/get_capabilities.hpp\n'}
+[6.484524] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs\n'}
+[6.485893] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg\n'}
+[6.487275] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[6.488573] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail\n'}
+[6.489861] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/dds_fastrtps\n'}
+[6.491119] (-) TimerEvent: {}
+[6.492932] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[6.494320] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv\n'}
+[6.497017] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail\n'}
+[6.498379] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/dds_fastrtps\n'}
+[6.500035] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[6.501441] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/librosclaw_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[6.502612] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs\n'}
+[6.503941] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg\n'}
+[6.505140] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[6.506218] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail\n'}
+[6.507318] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__rosidl_typesupport_introspection_c.h\n'}
+[6.508504] (rosclaw_msgs) StdoutLine: {'line': b'-- Installing: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__type_support.c\n'}
+[6.509685] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv\n'}
+[6.511090] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail\n'}
+[6.512352] (rosclaw_msgs) StdoutLine: {'line': b'-- Installing: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__type_support.c\n'}
+[6.513604] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__rosidl_typesupport_introspection_c.h\n'}
+[6.515022] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/librosclaw_msgs__rosidl_typesupport_introspection_c.so\n'}
+[6.516355] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/librosclaw_msgs__rosidl_typesupport_c.so\n'}
+[6.517644] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs\n'}
+[6.519093] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg\n'}
+[6.520292] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail\n'}
+[6.521518] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__type_support.cpp\n'}
+[6.522655] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__rosidl_typesupport_introspection_cpp.hpp\n'}
+[6.524043] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv\n'}
+[6.525423] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail\n'}
+[6.526991] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__type_support.cpp\n'}
+[6.528423] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__rosidl_typesupport_introspection_cpp.hpp\n'}
+[6.529682] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/librosclaw_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[6.530951] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/librosclaw_msgs__rosidl_typesupport_cpp.so\n'}
+[6.532180] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/environment/pythonpath.sh\n'}
+[6.533282] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/environment/pythonpath.dsv\n'}
+[6.534689] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs-0.0.1-py3.12.egg-info\n'}
+[6.535956] (rosclaw_msgs) StdoutLine: {'line': b'-- Installing: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs-0.0.1-py3.12.egg-info/dependency_links.txt\n'}
+[6.537097] (rosclaw_msgs) StdoutLine: {'line': b'-- Installing: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs-0.0.1-py3.12.egg-info/SOURCES.txt\n'}
+[6.538285] (rosclaw_msgs) StdoutLine: {'line': b'-- Installing: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs-0.0.1-py3.12.egg-info/top_level.txt\n'}
+[6.539495] (rosclaw_msgs) StdoutLine: {'line': b'-- Installing: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs-0.0.1-py3.12.egg-info/PKG-INFO\n'}
+[6.540919] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs\n'}
+[6.542122] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/msg\n'}
+[6.543285] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/msg/_capability_manifest.py\n'}
+[6.544443] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/msg/_capability_manifest_s.c\n'}
+[6.545663] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/msg/__init__.py\n'}
+[6.547202] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/srv\n'}
+[6.548606] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/srv/_get_capabilities.py\n'}
+[6.549934] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/srv/_get_capabilities_s.c\n'}
+[6.551191] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/srv/__init__.py\n'}
+[6.552343] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/rosclaw_msgs_s__rosidl_typesupport_c.so\n'}
+[6.553707] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/__init__.py\n'}
+[6.555612] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/_rosclaw_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[6.557011] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/_rosclaw_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[6.558380] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/rosclaw_msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[6.559898] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/_rosclaw_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[6.561203] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/rosclaw_msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[6.593118] (-) TimerEvent: {}
+[6.696006] (-) TimerEvent: {}
+[6.800970] (-) TimerEvent: {}
+[6.902401] (-) TimerEvent: {}
+[6.922174] (rosclaw_msgs) StdoutLine: {'line': b"Listing '/home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs'...\n"}
+[6.925199] (rosclaw_msgs) StdoutLine: {'line': b"Listing '/home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/msg'...\n"}
+[6.931497] (rosclaw_msgs) StdoutLine: {'line': b"Listing '/home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/srv'...\n"}
+[6.988058] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/rosclaw_msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[6.995176] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/rosclaw_msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[7.003955] (-) TimerEvent: {}
+[7.006140] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/rosclaw_msgs_s__rosidl_typesupport_c.so\n'}
+[7.008608] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/librosclaw_msgs__rosidl_generator_py.so\n'}
+[7.012452] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/msg/CapabilityManifest.idl\n'}
+[7.014649] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/srv/GetCapabilities.idl\n'}
+[7.017052] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/msg/CapabilityManifest.msg\n'}
+[7.020202] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/srv/GetCapabilities.srv\n'}
+[7.024207] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/ament_index/resource_index/package_run_dependencies/rosclaw_msgs\n'}
+[7.026777] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/ament_index/resource_index/parent_prefix_path/rosclaw_msgs\n'}
+[7.028908] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/environment/ament_prefix_path.sh\n'}
+[7.030582] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/environment/ament_prefix_path.dsv\n'}
+[7.031926] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/environment/path.sh\n'}
+[7.033605] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/environment/path.dsv\n'}
+[7.035597] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/local_setup.bash\n'}
+[7.037443] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/local_setup.sh\n'}
+[7.039003] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/local_setup.zsh\n'}
+[7.040792] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/local_setup.dsv\n'}
+[7.043629] (rosclaw_msgs) StdoutLine: {'line': b'-- Installing: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/package.dsv\n'}
+[7.045602] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/ament_index/resource_index/packages/rosclaw_msgs\n'}
+[7.048357] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/export_rosclaw_msgs__rosidl_generator_cExport.cmake\n'}
+[7.050362] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/export_rosclaw_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[7.052575] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/export_rosclaw_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[7.054263] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/export_rosclaw_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[7.056465] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/export_rosclaw_msgs__rosidl_generator_cppExport.cmake\n'}
+[7.058388] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/export_rosclaw_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[7.059589] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/export_rosclaw_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[7.061688] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosclaw_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[7.064395] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosclaw_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[7.066287] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosclaw_msgs__rosidl_typesupport_cExport.cmake\n'}
+[7.068211] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosclaw_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[7.069435] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosclaw_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[7.071865] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosclaw_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[7.074210] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosclaw_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[7.076533] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosclaw_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[7.077900] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/export_rosclaw_msgs__rosidl_generator_pyExport.cmake\n'}
+[7.079042] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/export_rosclaw_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[7.080300] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[7.081566] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[7.082855] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[7.084088] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[7.085400] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[7.086824] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[7.088028] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[7.089489] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosclaw_msgsConfig.cmake\n'}
+[7.090608] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosclaw_msgsConfig-version.cmake\n'}
+[7.091671] (rosclaw_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/package.xml\n'}
+[7.100380] (rosclaw_msgs) CommandEnded: {'returncode': 0}
+[7.106649] (-) TimerEvent: {}
+[7.212408] (-) TimerEvent: {}
+[7.317838] (-) TimerEvent: {}
+[7.352418] (rosclaw_msgs) JobEnded: {'identifier': 'rosclaw_msgs', 'rc': 0}
+[7.365801] (rosclaw_discovery) JobStarted: {'identifier': 'rosclaw_discovery'}
+[7.420913] (-) TimerEvent: {}
+[7.522115] (-) TimerEvent: {}
+[7.625974] (-) TimerEvent: {}
+[7.727265] (-) TimerEvent: {}
+[7.831343] (-) TimerEvent: {}
+[7.932935] (-) TimerEvent: {}
+[8.035024] (-) TimerEvent: {}
+[8.136482] (-) TimerEvent: {}
+[8.237875] (-) TimerEvent: {}
+[8.339936] (-) TimerEvent: {}
+[8.442182] (-) TimerEvent: {}
+[8.544572] (-) TimerEvent: {}
+[8.648411] (-) TimerEvent: {}
+[8.751616] (-) TimerEvent: {}
+[8.854014] (-) TimerEvent: {}
+[8.955290] (-) TimerEvent: {}
+[9.057426] (-) TimerEvent: {}
+[9.158940] (-) TimerEvent: {}
+[9.260928] (-) TimerEvent: {}
+[9.362343] (-) TimerEvent: {}
+[9.464548] (-) TimerEvent: {}
+[9.567680] (-) TimerEvent: {}
+[9.669449] (-) TimerEvent: {}
+[9.774641] (-) TimerEvent: {}
+[9.877046] (-) TimerEvent: {}
+[9.985029] (-) TimerEvent: {}
+[10.086601] (-) TimerEvent: {}
+[10.191330] (-) TimerEvent: {}
+[10.294820] (-) TimerEvent: {}
+[10.397413] (-) TimerEvent: {}
+[10.498702] (-) TimerEvent: {}
+[10.599971] (-) TimerEvent: {}
+[10.701168] (-) TimerEvent: {}
+[10.802430] (-) TimerEvent: {}
+[10.903650] (-) TimerEvent: {}
+[11.008811] (-) TimerEvent: {}
+[11.111979] (-) TimerEvent: {}
+[11.216131] (-) TimerEvent: {}
+[11.318562] (-) TimerEvent: {}
+[11.423469] (-) TimerEvent: {}
+[11.527148] (-) TimerEvent: {}
+[11.629281] (-) TimerEvent: {}
+[11.734158] (-) TimerEvent: {}
+[11.836407] (-) TimerEvent: {}
+[11.937962] (-) TimerEvent: {}
+[12.041498] (-) TimerEvent: {}
+[12.147025] (-) TimerEvent: {}
+[12.250895] (-) TimerEvent: {}
+[12.352917] (-) TimerEvent: {}
+[12.455589] (-) TimerEvent: {}
+[12.556930] (-) TimerEvent: {}
+[12.658979] (-) TimerEvent: {}
+[12.761183] (-) TimerEvent: {}
+[12.862384] (-) TimerEvent: {}
+[12.963160] (-) TimerEvent: {}
+[13.063885] (-) TimerEvent: {}
+[13.165363] (-) TimerEvent: {}
+[13.266948] (-) TimerEvent: {}
+[13.368247] (-) TimerEvent: {}
+[13.473006] (-) TimerEvent: {}
+[13.574508] (-) TimerEvent: {}
+[13.675994] (-) TimerEvent: {}
+[13.771771] (radar_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/radar_pkg', 'build', '--build-base', '/home/pi/ros_ws/build/radar_pkg/build', 'install', '--record', '/home/pi/ros_ws/build/radar_pkg/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/pi/ros_ws/src/radar_pkg', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'pi', 'SSH_CLIENT': '192.168.137.1 61946 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/pi/ros_ws/install/rosclaw_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/pi', 'OLDPWD': '/home/pi/ros_ws', 'SSH_TTY': '/dev/pts/1', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/pi/ros_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'pi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '8', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/pi/ros_ws/install/rosclaw_discovery:/home/pi/ros_ws/install/rosclaw_msgs:/home/pi/ros_ws/install/rosclaw_agent:/home/pi/ros_ws/install/radar_pkg:/home/pi/ros_ws/install/ldlidar:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/pi/ros_ws/build/radar_pkg', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.137.1 61946 192.168.137.100 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/pi/ros_ws/build/radar_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/ros_ws/install/radar_pkg/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_agent/lib/python3.12/site-packages:/home/pi/ros_ws/install/radar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/pi/ros_ws/install/rosclaw_msgs:/home/pi/ros_ws/install/ldlidar:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[13.781523] (-) TimerEvent: {}
+[13.884107] (-) TimerEvent: {}
+[13.989611] (-) TimerEvent: {}
+[14.091492] (-) TimerEvent: {}
+[14.193590] (-) TimerEvent: {}
+[14.227144] (rosclaw_agent) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../../../../build/rosclaw_agent', 'build', '--build-base', '/home/pi/ros_ws/build/rosclaw_agent/build', 'install', '--record', '/home/pi/ros_ws/build/rosclaw_agent/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/pi/ros_ws/src/rosclaw/ros2_ws/src/rosclaw_agent', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'pi', 'SSH_CLIENT': '192.168.137.1 61946 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/pi/ros_ws/install/rosclaw_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/pi', 'OLDPWD': '/home/pi/ros_ws', 'SSH_TTY': '/dev/pts/1', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/pi/ros_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'pi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '8', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/pi/ros_ws/install/rosclaw_discovery:/home/pi/ros_ws/install/rosclaw_msgs:/home/pi/ros_ws/install/rosclaw_agent:/home/pi/ros_ws/install/radar_pkg:/home/pi/ros_ws/install/ldlidar:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/pi/ros_ws/build/rosclaw_agent', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.137.1 61946 192.168.137.100 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/pi/ros_ws/build/rosclaw_agent/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/ros_ws/install/rosclaw_agent/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_agent/lib/python3.12/site-packages:/home/pi/ros_ws/install/radar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/pi/ros_ws/install/rosclaw_msgs:/home/pi/ros_ws/install/ldlidar:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[14.294982] (-) TimerEvent: {}
+[14.398998] (-) TimerEvent: {}
+[14.500457] (-) TimerEvent: {}
+[14.602036] (-) TimerEvent: {}
+[14.707469] (-) TimerEvent: {}
+[14.810446] (-) TimerEvent: {}
+[14.913468] (-) TimerEvent: {}
+[15.016013] (-) TimerEvent: {}
+[15.117546] (-) TimerEvent: {}
+[15.219707] (-) TimerEvent: {}
+[15.321275] (-) TimerEvent: {}
+[15.423950] (-) TimerEvent: {}
+[15.526632] (-) TimerEvent: {}
+[15.628956] (-) TimerEvent: {}
+[15.730420] (-) TimerEvent: {}
+[15.833555] (-) TimerEvent: {}
+[15.937903] (-) TimerEvent: {}
+[16.039978] (-) TimerEvent: {}
+[16.141419] (-) TimerEvent: {}
+[16.243510] (-) TimerEvent: {}
+[16.345224] (-) TimerEvent: {}
+[16.448053] (-) TimerEvent: {}
+[16.549202] (-) TimerEvent: {}
+[16.651340] (-) TimerEvent: {}
+[16.752931] (-) TimerEvent: {}
+[16.855219] (-) TimerEvent: {}
+[16.957505] (-) TimerEvent: {}
+[17.059668] (-) TimerEvent: {}
+[17.161179] (-) TimerEvent: {}
+[17.263586] (-) TimerEvent: {}
+[17.365814] (-) TimerEvent: {}
+[17.402000] (radar_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[17.466112] (-) TimerEvent: {}
+[17.568195] (-) TimerEvent: {}
+[17.669895] (-) TimerEvent: {}
+[17.684796] (radar_pkg) StdoutLine: {'line': b'writing ../../build/radar_pkg/radar_pkg.egg-info/PKG-INFO\n'}
+[17.687179] (radar_pkg) StdoutLine: {'line': b'writing dependency_links to ../../build/radar_pkg/radar_pkg.egg-info/dependency_links.txt\n'}
+[17.696910] (radar_pkg) StdoutLine: {'line': b'writing entry points to ../../build/radar_pkg/radar_pkg.egg-info/entry_points.txt\n'}
+[17.699230] (radar_pkg) StdoutLine: {'line': b'writing requirements to ../../build/radar_pkg/radar_pkg.egg-info/requires.txt\n'}
+[17.701464] (radar_pkg) StdoutLine: {'line': b'writing top-level names to ../../build/radar_pkg/radar_pkg.egg-info/top_level.txt\n'}
+[17.770829] (-) TimerEvent: {}
+[17.821506] (rosclaw_agent) StdoutLine: {'line': b'running egg_info\n'}
+[17.872640] (-) TimerEvent: {}
+[17.973936] (-) TimerEvent: {}
+[17.987855] (radar_pkg) StdoutLine: {'line': b"reading manifest file '../../build/radar_pkg/radar_pkg.egg-info/SOURCES.txt'\n"}
+[17.997181] (radar_pkg) StdoutLine: {'line': b"writing manifest file '../../build/radar_pkg/radar_pkg.egg-info/SOURCES.txt'\n"}
+[18.001835] (radar_pkg) StdoutLine: {'line': b'running build\n'}
+[18.003516] (radar_pkg) StdoutLine: {'line': b'running install\n'}
+[18.076369] (-) TimerEvent: {}
+[18.077932] (radar_pkg) StdoutLine: {'line': b'running install_data\n'}
+[18.082784] (radar_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[18.112256] (rosclaw_agent) StdoutLine: {'line': b'writing ../../../../../build/rosclaw_agent/rosclaw_agent.egg-info/PKG-INFO\n'}
+[18.116418] (rosclaw_agent) StdoutLine: {'line': b'writing dependency_links to ../../../../../build/rosclaw_agent/rosclaw_agent.egg-info/dependency_links.txt\n'}
+[18.118698] (rosclaw_agent) StdoutLine: {'line': b'writing entry points to ../../../../../build/rosclaw_agent/rosclaw_agent.egg-info/entry_points.txt\n'}
+[18.121813] (rosclaw_agent) StdoutLine: {'line': b'writing requirements to ../../../../../build/rosclaw_agent/rosclaw_agent.egg-info/requires.txt\n'}
+[18.123366] (rosclaw_agent) StdoutLine: {'line': b'writing top-level names to ../../../../../build/rosclaw_agent/rosclaw_agent.egg-info/top_level.txt\n'}
+[18.176641] (-) TimerEvent: {}
+[18.280316] (-) TimerEvent: {}
+[18.381642] (-) TimerEvent: {}
+[18.486090] (-) TimerEvent: {}
+[18.596400] (-) TimerEvent: {}
+[18.702610] (-) TimerEvent: {}
+[18.757996] (radar_pkg) StdoutLine: {'line': b"removing '/home/pi/ros_ws/install/radar_pkg/lib/python3.12/site-packages/radar_pkg-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[18.764375] (radar_pkg) StdoutLine: {'line': b'Copying ../../build/radar_pkg/radar_pkg.egg-info to /home/pi/ros_ws/install/radar_pkg/lib/python3.12/site-packages/radar_pkg-0.0.0-py3.12.egg-info\n'}
+[18.782113] (radar_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[18.791443] (rosclaw_agent) StdoutLine: {'line': b"reading manifest file '../../../../../build/rosclaw_agent/rosclaw_agent.egg-info/SOURCES.txt'\n"}
+[18.802865] (rosclaw_agent) StdoutLine: {'line': b"writing manifest file '../../../../../build/rosclaw_agent/rosclaw_agent.egg-info/SOURCES.txt'\n"}
+[18.805658] (-) TimerEvent: {}
+[18.807532] (rosclaw_agent) StdoutLine: {'line': b'running build\n'}
+[18.809466] (rosclaw_agent) StdoutLine: {'line': b'running build_py\n'}
+[18.814870] (rosclaw_agent) StdoutLine: {'line': b'running install\n'}
+[18.843827] (rosclaw_discovery) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../../../../build/rosclaw_discovery', 'build', '--build-base', '/home/pi/ros_ws/build/rosclaw_discovery/build', 'install', '--record', '/home/pi/ros_ws/build/rosclaw_discovery/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/pi/ros_ws/src/rosclaw/ros2_ws/src/rosclaw_discovery', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'pi', 'SSH_CLIENT': '192.168.137.1 61946 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/pi/ros_ws/install/rosclaw_msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/pi', 'OLDPWD': '/home/pi/ros_ws', 'SSH_TTY': '/dev/pts/1', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/pi/ros_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'pi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '8', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/pi/ros_ws/install/rosclaw_discovery:/home/pi/ros_ws/install/rosclaw_msgs:/home/pi/ros_ws/install/rosclaw_agent:/home/pi/ros_ws/install/radar_pkg:/home/pi/ros_ws/install/ldlidar:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/pi/ros_ws/build/rosclaw_discovery', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.137.1 61946 192.168.137.100 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/pi/ros_ws/build/rosclaw_discovery/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_agent/lib/python3.12/site-packages:/home/pi/ros_ws/install/radar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/pi/ros_ws/install/rosclaw_msgs:/home/pi/ros_ws/install/ldlidar:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[18.889365] (rosclaw_agent) StdoutLine: {'line': b'running install_lib\n'}
+[18.906360] (-) TimerEvent: {}
+[19.008299] (-) TimerEvent: {}
+[19.110595] (-) TimerEvent: {}
+[19.198778] (rosclaw_agent) StdoutLine: {'line': b'running install_data\n'}
+[19.200963] (rosclaw_agent) StdoutLine: {'line': b'running install_egg_info\n'}
+[19.210939] (-) TimerEvent: {}
+[19.313089] (-) TimerEvent: {}
+[19.414616] (-) TimerEvent: {}
+[19.518140] (-) TimerEvent: {}
+[19.521279] (rosclaw_agent) StdoutLine: {'line': b"removing '/home/pi/ros_ws/install/rosclaw_agent/lib/python3.12/site-packages/rosclaw_agent-0.0.1-py3.12.egg-info' (and everything under it)\n"}
+[19.525258] (rosclaw_agent) StdoutLine: {'line': b'Copying ../../../../../build/rosclaw_agent/rosclaw_agent.egg-info to /home/pi/ros_ws/install/rosclaw_agent/lib/python3.12/site-packages/rosclaw_agent-0.0.1-py3.12.egg-info\n'}
+[19.540948] (rosclaw_agent) StdoutLine: {'line': b'running install_scripts\n'}
+[19.618430] (-) TimerEvent: {}
+[19.720293] (-) TimerEvent: {}
+[19.821541] (-) TimerEvent: {}
+[19.922550] (-) TimerEvent: {}
+[20.024871] (-) TimerEvent: {}
+[20.126295] (-) TimerEvent: {}
+[20.228394] (-) TimerEvent: {}
+[20.331178] (-) TimerEvent: {}
+[20.432647] (-) TimerEvent: {}
+[20.533932] (-) TimerEvent: {}
+[20.636942] (-) TimerEvent: {}
+[20.742993] (-) TimerEvent: {}
+[20.787468] (radar_pkg) StdoutLine: {'line': b'Installing radar_collision_warning script to /home/pi/ros_ws/install/radar_pkg/lib/radar_pkg\n'}
+[20.789606] (radar_pkg) StdoutLine: {'line': b"writing list of installed files to '/home/pi/ros_ws/build/radar_pkg/install.log'\n"}
+[20.843405] (-) TimerEvent: {}
+[20.948108] (-) TimerEvent: {}
+[21.053061] (radar_pkg) CommandEnded: {'returncode': 0}
+[21.058833] (-) TimerEvent: {}
+[21.127876] (radar_pkg) JobEnded: {'identifier': 'radar_pkg', 'rc': 0}
+[21.159068] (-) TimerEvent: {}
+[21.260220] (-) TimerEvent: {}
+[21.362444] (-) TimerEvent: {}
+[21.463873] (-) TimerEvent: {}
+[21.565053] (-) TimerEvent: {}
+[21.577997] (rosclaw_agent) StdoutLine: {'line': b'Installing agent_node script to /home/pi/ros_ws/install/rosclaw_agent/lib/rosclaw_agent\n'}
+[21.581508] (rosclaw_agent) StdoutLine: {'line': b"writing list of installed files to '/home/pi/ros_ws/build/rosclaw_agent/install.log'\n"}
+[21.665404] (-) TimerEvent: {}
+[21.767127] (-) TimerEvent: {}
+[21.833522] (rosclaw_agent) CommandEnded: {'returncode': 0}
+[21.869479] (-) TimerEvent: {}
+[21.902643] (rosclaw_agent) JobEnded: {'identifier': 'rosclaw_agent', 'rc': 0}
+[21.969789] (-) TimerEvent: {}
+[22.070702] (-) TimerEvent: {}
+[22.171804] (-) TimerEvent: {}
+[22.272861] (-) TimerEvent: {}
+[22.373883] (-) TimerEvent: {}
+[22.452025] (rosclaw_discovery) StdoutLine: {'line': b'running egg_info\n'}
+[22.474097] (-) TimerEvent: {}
+[22.575199] (-) TimerEvent: {}
+[22.676279] (-) TimerEvent: {}
+[22.698831] (rosclaw_discovery) StdoutLine: {'line': b'writing ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/PKG-INFO\n'}
+[22.701148] (rosclaw_discovery) StdoutLine: {'line': b'writing dependency_links to ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/dependency_links.txt\n'}
+[22.703530] (rosclaw_discovery) StdoutLine: {'line': b'writing entry points to ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/entry_points.txt\n'}
+[22.705375] (rosclaw_discovery) StdoutLine: {'line': b'writing requirements to ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/requires.txt\n'}
+[22.706839] (rosclaw_discovery) StdoutLine: {'line': b'writing top-level names to ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/top_level.txt\n'}
+[22.776551] (-) TimerEvent: {}
+[22.877919] (-) TimerEvent: {}
+[22.978948] (-) TimerEvent: {}
+[23.079926] (-) TimerEvent: {}
+[23.157352] (rosclaw_discovery) StdoutLine: {'line': b"reading manifest file '../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/SOURCES.txt'\n"}
+[23.161120] (rosclaw_discovery) StdoutLine: {'line': b"writing manifest file '../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/SOURCES.txt'\n"}
+[23.161924] (rosclaw_discovery) StdoutLine: {'line': b'running build\n'}
+[23.162625] (rosclaw_discovery) StdoutLine: {'line': b'running build_py\n'}
+[23.164194] (rosclaw_discovery) StdoutLine: {'line': b'running install\n'}
+[23.180054] (-) TimerEvent: {}
+[23.194177] (rosclaw_discovery) StdoutLine: {'line': b'running install_lib\n'}
+[23.280213] (-) TimerEvent: {}
+[23.298679] (rosclaw_discovery) StdoutLine: {'line': b'running install_data\n'}
+[23.299467] (rosclaw_discovery) StdoutLine: {'line': b'running install_egg_info\n'}
+[23.380351] (-) TimerEvent: {}
+[23.405532] (rosclaw_discovery) StdoutLine: {'line': b"removing '/home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages/rosclaw_discovery-0.0.1-py3.12.egg-info' (and everything under it)\n"}
+[23.407608] (rosclaw_discovery) StdoutLine: {'line': b'Copying ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info to /home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages/rosclaw_discovery-0.0.1-py3.12.egg-info\n'}
+[23.413926] (rosclaw_discovery) StdoutLine: {'line': b'running install_scripts\n'}
+[23.480602] (-) TimerEvent: {}
+[23.581402] (-) TimerEvent: {}
+[23.682026] (-) TimerEvent: {}
+[23.782589] (-) TimerEvent: {}
+[23.883343] (-) TimerEvent: {}
+[23.983943] (-) TimerEvent: {}
+[24.084580] (-) TimerEvent: {}
+[24.185232] (-) TimerEvent: {}
+[24.187134] (rosclaw_discovery) StdoutLine: {'line': b'Installing discovery_node script to /home/pi/ros_ws/install/rosclaw_discovery/lib/rosclaw_discovery\n'}
+[24.189055] (rosclaw_discovery) StdoutLine: {'line': b"writing list of installed files to '/home/pi/ros_ws/build/rosclaw_discovery/install.log'\n"}
+[24.285476] (-) TimerEvent: {}
+[24.340202] (rosclaw_discovery) CommandEnded: {'returncode': 0}
+[24.385593] (-) TimerEvent: {}
+[24.387003] (rosclaw_discovery) JobEnded: {'identifier': 'rosclaw_discovery', 'rc': 0}
+[24.390617] (-) EventReactorShutdown: {}

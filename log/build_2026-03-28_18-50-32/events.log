@@ -1,0 +1,214 @@
+[0.000000] (-) TimerEvent: {}
+[0.001246] (-) JobUnselected: {'identifier': 'ldlidar'}
+[0.001451] (-) JobUnselected: {'identifier': 'px4_msgs'}
+[0.001638] (-) JobUnselected: {'identifier': 'px4_ros_com'}
+[0.001750] (-) JobUnselected: {'identifier': 'radar_pkg'}
+[0.001828] (-) JobUnselected: {'identifier': 'rosclaw_agent'}
+[0.001901] (-) JobUnselected: {'identifier': 'rosclaw_discovery'}
+[0.001971] (-) JobUnselected: {'identifier': 'rosclaw_msgs'}
+[0.002050] (microxrcedds_agent) JobQueued: {'identifier': 'microxrcedds_agent', 'dependencies': OrderedDict()}
+[0.004739] (microxrcedds_agent) JobStarted: {'identifier': 'microxrcedds_agent'}
+[0.056220] (microxrcedds_agent) JobProgress: {'identifier': 'microxrcedds_agent', 'progress': 'cmake'}
+[0.063963] (microxrcedds_agent) Command: {'cmd': ['/usr/bin/cmake', '/home/pi/ros_ws/src/micro_ros_agent', '-DCMAKE_BUILD_TYPE=Release', '-DUAGENT_ISOLATED_INSTALL=OFF', '-DUAGENT_USE_SYSTEM_FASTCDR=ON', '-DUAGENT_USE_SYSTEM_FASTDDS=ON', '-DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/microxrcedds_agent'], 'cwd': '/home/pi/ros_ws/build/microxrcedds_agent', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'pi', 'SSH_CLIENT': '192.168.137.1 7541 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/pi', 'OLDPWD': '/home/pi/ros_ws/build', 'SSH_TTY': '/dev/pts/3', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'pi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm', 'XDG_SESSION_ID': '8', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': 'localhost:11.0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/pi/ros_ws/build/microxrcedds_agent', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.137.1 7541 192.168.137.100 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[0.099054] (-) TimerEvent: {}
+[0.199845] (-) TimerEvent: {}
+[0.212804] (microxrcedds_agent) StdoutLine: {'line': b'-- Found TinyXML2: /usr/lib/aarch64-linux-gnu/cmake/tinyxml2\n'}
+[0.300104] (-) TimerEvent: {}
+[0.320471] (microxrcedds_agent) StdoutLine: {'line': b'-- Configuring done (0.2s)\n'}
+[0.400307] (-) TimerEvent: {}
+[0.431256] (microxrcedds_agent) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[0.485231] (microxrcedds_agent) StdoutLine: {'line': b'-- Build files have been written to: /home/pi/ros_ws/build/microxrcedds_agent\n'}
+[0.500386] (microxrcedds_agent) CommandEnded: {'returncode': 0}
+[0.501625] (-) TimerEvent: {}
+[0.501991] (microxrcedds_agent) JobProgress: {'identifier': 'microxrcedds_agent', 'progress': 'build'}
+[0.502101] (microxrcedds_agent) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/pi/ros_ws/build/microxrcedds_agent', '--', '-j4', '-l4'], 'cwd': '/home/pi/ros_ws/build/microxrcedds_agent', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'pi', 'SSH_CLIENT': '192.168.137.1 7541 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/pi', 'OLDPWD': '/home/pi/ros_ws/build', 'SSH_TTY': '/dev/pts/3', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'pi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm', 'XDG_SESSION_ID': '8', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': 'localhost:11.0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/pi/ros_ws/build/microxrcedds_agent', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.137.1 7541 192.168.137.100 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[0.601832] (-) TimerEvent: {}
+[0.703748] (-) TimerEvent: {}
+[0.806670] (-) TimerEvent: {}
+[0.834801] (microxrcedds_agent) StdoutLine: {'line': b'[  2%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Agent.cpp.o\x1b[0m\n'}
+[0.869383] (microxrcedds_agent) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/processor/Processor.cpp.o\x1b[0m\n'}
+[0.905625] (microxrcedds_agent) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/AgentInstance.cpp.o\x1b[0m\n'}
+[0.911710] (microxrcedds_agent) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Root.cpp.o\x1b[0m\n'}
+[0.912554] (-) TimerEvent: {}
+[1.013234] (-) TimerEvent: {}
+[1.117651] (-) TimerEvent: {}
+[1.218434] (-) TimerEvent: {}
+[1.321656] (-) TimerEvent: {}
+[1.422387] (-) TimerEvent: {}
+[1.528659] (-) TimerEvent: {}
+[1.629598] (-) TimerEvent: {}
+[1.736671] (-) TimerEvent: {}
+[1.837555] (-) TimerEvent: {}
+[1.938429] (-) TimerEvent: {}
+[2.041139] (-) TimerEvent: {}
+[2.142842] (-) TimerEvent: {}
+[2.248393] (-) TimerEvent: {}
+[2.349242] (-) TimerEvent: {}
+[2.452999] (-) TimerEvent: {}
+[2.553908] (-) TimerEvent: {}
+[2.658675] (-) TimerEvent: {}
+[2.759620] (-) TimerEvent: {}
+[2.864374] (-) TimerEvent: {}
+[2.967680] (-) TimerEvent: {}
+[3.068678] (-) TimerEvent: {}
+[3.172714] (-) TimerEvent: {}
+[3.273653] (-) TimerEvent: {}
+[3.379676] (-) TimerEvent: {}
+[3.482702] (-) TimerEvent: {}
+[3.583649] (-) TimerEvent: {}
+[3.691689] (-) TimerEvent: {}
+[3.792584] (-) TimerEvent: {}
+[3.893464] (-) TimerEvent: {}
+[3.999677] (-) TimerEvent: {}
+[4.100592] (-) TimerEvent: {}
+[4.201379] (-) TimerEvent: {}
+[4.303678] (-) TimerEvent: {}
+[4.404545] (-) TimerEvent: {}
+[4.513772] (-) TimerEvent: {}
+[4.624713] (-) TimerEvent: {}
+[4.730943] (-) TimerEvent: {}
+[4.845869] (-) TimerEvent: {}
+[4.950123] (-) TimerEvent: {}
+[5.053685] (-) TimerEvent: {}
+[5.156685] (-) TimerEvent: {}
+[5.257556] (-) TimerEvent: {}
+[5.363692] (-) TimerEvent: {}
+[5.465724] (-) TimerEvent: {}
+[5.566692] (-) TimerEvent: {}
+[5.677694] (-) TimerEvent: {}
+[5.779271] (-) TimerEvent: {}
+[5.883913] (-) TimerEvent: {}
+[5.984809] (-) TimerEvent: {}
+[6.085645] (-) TimerEvent: {}
+[6.189130] (-) TimerEvent: {}
+[6.291130] (-) TimerEvent: {}
+[6.397701] (-) TimerEvent: {}
+[6.498666] (-) TimerEvent: {}
+[6.601061] (-) TimerEvent: {}
+[6.707684] (-) TimerEvent: {}
+[6.808978] (-) TimerEvent: {}
+[6.909865] (-) TimerEvent: {}
+[7.017688] (-) TimerEvent: {}
+[7.118604] (-) TimerEvent: {}
+[7.219552] (-) TimerEvent: {}
+[7.321708] (-) TimerEvent: {}
+[7.425680] (-) TimerEvent: {}
+[7.527222] (-) TimerEvent: {}
+[7.632149] (-) TimerEvent: {}
+[7.735664] (-) TimerEvent: {}
+[7.836585] (-) TimerEvent: {}
+[7.941196] (-) TimerEvent: {}
+[8.042634] (-) TimerEvent: {}
+[8.147178] (-) TimerEvent: {}
+[8.248230] (-) TimerEvent: {}
+[8.354672] (-) TimerEvent: {}
+[8.455587] (-) TimerEvent: {}
+[8.556476] (-) TimerEvent: {}
+[8.664701] (-) TimerEvent: {}
+[8.768750] (-) TimerEvent: {}
+[8.876725] (-) TimerEvent: {}
+[8.983216] (-) TimerEvent: {}
+[9.093647] (-) TimerEvent: {}
+[9.194663] (-) TimerEvent: {}
+[9.305675] (-) TimerEvent: {}
+[9.408917] (-) TimerEvent: {}
+[9.518725] (-) TimerEvent: {}
+[9.625691] (-) TimerEvent: {}
+[9.734675] (-) TimerEvent: {}
+[9.835598] (-) TimerEvent: {}
+[9.940681] (-) TimerEvent: {}
+[10.041529] (-) TimerEvent: {}
+[10.142402] (-) TimerEvent: {}
+[10.249676] (-) TimerEvent: {}
+[10.350585] (-) TimerEvent: {}
+[10.451539] (-) TimerEvent: {}
+[10.555036] (-) TimerEvent: {}
+[10.660692] (-) TimerEvent: {}
+[10.761660] (-) TimerEvent: {}
+[10.864687] (-) TimerEvent: {}
+[10.965731] (-) TimerEvent: {}
+[11.071678] (-) TimerEvent: {}
+[11.176752] (-) TimerEvent: {}
+[11.279673] (-) TimerEvent: {}
+[11.380860] (-) TimerEvent: {}
+[11.485694] (-) TimerEvent: {}
+[11.588673] (-) TimerEvent: {}
+[11.689575] (-) TimerEvent: {}
+[11.795813] (-) TimerEvent: {}
+[11.908731] (-) TimerEvent: {}
+[12.013744] (-) TimerEvent: {}
+[12.123732] (-) TimerEvent: {}
+[12.225688] (-) TimerEvent: {}
+[12.336670] (-) TimerEvent: {}
+[12.439726] (-) TimerEvent: {}
+[12.540627] (-) TimerEvent: {}
+[12.642697] (-) TimerEvent: {}
+[12.745037] (-) TimerEvent: {}
+[12.849667] (-) TimerEvent: {}
+[12.952679] (-) TimerEvent: {}
+[13.055683] (-) TimerEvent: {}
+[13.157692] (-) TimerEvent: {}
+[13.259673] (-) TimerEvent: {}
+[13.360585] (-) TimerEvent: {}
+[13.468032] (-) TimerEvent: {}
+[13.568878] (-) TimerEvent: {}
+[13.676730] (-) TimerEvent: {}
+[13.779991] (-) TimerEvent: {}
+[13.889701] (-) TimerEvent: {}
+[13.997697] (-) TimerEvent: {}
+[14.098695] (-) TimerEvent: {}
+[14.201066] (-) TimerEvent: {}
+[14.305896] (-) TimerEvent: {}
+[14.410714] (-) TimerEvent: {}
+[14.511590] (-) TimerEvent: {}
+[14.612393] (-) TimerEvent: {}
+[14.715762] (-) TimerEvent: {}
+[14.820692] (-) TimerEvent: {}
+[14.921589] (-) TimerEvent: {}
+[15.026711] (-) TimerEvent: {}
+[15.127683] (-) TimerEvent: {}
+[15.230702] (-) TimerEvent: {}
+[15.331550] (-) TimerEvent: {}
+[15.432392] (-) TimerEvent: {}
+[15.534710] (-) TimerEvent: {}
+[15.635655] (-) TimerEvent: {}
+[15.737701] (-) TimerEvent: {}
+[15.838639] (-) TimerEvent: {}
+[15.941676] (-) TimerEvent: {}
+[16.044711] (-) TimerEvent: {}
+[16.145683] (-) TimerEvent: {}
+[16.248616] (-) TimerEvent: {}
+[16.351688] (-) TimerEvent: {}
+[16.457681] (-) TimerEvent: {}
+[16.559711] (-) TimerEvent: {}
+[16.662674] (-) TimerEvent: {}
+[16.767747] (-) TimerEvent: {}
+[16.869028] (-) TimerEvent: {}
+[16.972674] (-) TimerEvent: {}
+[17.075667] (-) TimerEvent: {}
+[17.176665] (-) TimerEvent: {}
+[17.279701] (-) TimerEvent: {}
+[17.382687] (-) TimerEvent: {}
+[17.489707] (-) TimerEvent: {}
+[17.590707] (-) TimerEvent: {}
+[17.696717] (-) TimerEvent: {}
+[17.803701] (-) TimerEvent: {}
+[17.905991] (-) TimerEvent: {}
+[18.012690] (-) TimerEvent: {}
+[18.113664] (-) TimerEvent: {}
+[18.218689] (-) TimerEvent: {}
+[18.329706] (-) TimerEvent: {}
+[18.430643] (-) TimerEvent: {}
+[18.531443] (-) TimerEvent: {}
+[18.635074] (-) TimerEvent: {}
+[18.741701] (-) TimerEvent: {}
+[18.784084] (microxrcedds_agent) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/microxrcedds_agent.dir/build.make:76: CMakeFiles/microxrcedds_agent.dir/src/cpp/Agent.cpp.o] Interrupt\n'}
+[18.796669] (microxrcedds_agent) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/microxrcedds_agent.dir/build.make:104: CMakeFiles/microxrcedds_agent.dir/src/cpp/Root.cpp.o] Interrupt\n'}
+[18.804025] (microxrcedds_agent) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/microxrcedds_agent.dir/build.make:118: CMakeFiles/microxrcedds_agent.dir/src/cpp/processor/Processor.cpp.o] Interrupt\n'}
+[18.805307] (microxrcedds_agent) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/microxrcedds_agent.dir/build.make:90: CMakeFiles/microxrcedds_agent.dir/src/cpp/AgentInstance.cpp.o] Interrupt\n'}
+[18.812245] (microxrcedds_agent) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:85: CMakeFiles/microxrcedds_agent.dir/all] Interrupt\n'}
+[18.828383] (microxrcedds_agent) StderrLine: {'line': b'gmake: *** [Makefile:136: all] Interrupt\n'}
+[18.844911] (-) TimerEvent: {}
+[18.930021] (microxrcedds_agent) CommandEnded: {'returncode': -2}
+[18.931799] (microxrcedds_agent) JobEnded: {'identifier': 'microxrcedds_agent', 'rc': 'SIGINT'}
+[18.939932] (-) EventReactorShutdown: {}

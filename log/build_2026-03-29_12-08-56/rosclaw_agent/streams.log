@@ -1,0 +1,21 @@
+[7.308s] Invoking command in '/home/pi/ros_ws/src/rosclaw/ros2_ws/src/rosclaw_agent': PYTHONPATH=/home/pi/ros_ws/build/rosclaw_agent/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/ros_ws/install/rosclaw_agent/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../../build/rosclaw_agent build --build-base /home/pi/ros_ws/build/rosclaw_agent/build install --record /home/pi/ros_ws/build/rosclaw_agent/install.log --single-version-externally-managed install_data
+[8.731s] running egg_info
+[8.830s] writing ../../../../../build/rosclaw_agent/rosclaw_agent.egg-info/PKG-INFO
+[11.839s] writing dependency_links to ../../../../../build/rosclaw_agent/rosclaw_agent.egg-info/dependency_links.txt
+[11.930s] writing entry points to ../../../../../build/rosclaw_agent/rosclaw_agent.egg-info/entry_points.txt
+[11.932s] writing requirements to ../../../../../build/rosclaw_agent/rosclaw_agent.egg-info/requires.txt
+[11.943s] writing top-level names to ../../../../../build/rosclaw_agent/rosclaw_agent.egg-info/top_level.txt
+[12.191s] reading manifest file '../../../../../build/rosclaw_agent/rosclaw_agent.egg-info/SOURCES.txt'
+[13.019s] writing manifest file '../../../../../build/rosclaw_agent/rosclaw_agent.egg-info/SOURCES.txt'
+[13.021s] running build
+[13.021s] running build_py
+[13.068s] running install
+[13.117s] running install_lib
+[14.721s] running install_data
+[14.723s] running install_egg_info
+[14.738s] removing '/home/pi/ros_ws/install/rosclaw_agent/lib/python3.12/site-packages/rosclaw_agent-0.0.1-py3.12.egg-info' (and everything under it)
+[14.741s] Copying ../../../../../build/rosclaw_agent/rosclaw_agent.egg-info to /home/pi/ros_ws/install/rosclaw_agent/lib/python3.12/site-packages/rosclaw_agent-0.0.1-py3.12.egg-info
+[14.888s] running install_scripts
+[15.812s] Installing agent_node script to /home/pi/ros_ws/install/rosclaw_agent/lib/rosclaw_agent
+[18.552s] writing list of installed files to '/home/pi/ros_ws/build/rosclaw_agent/install.log'
+[19.489s] Invoked command in '/home/pi/ros_ws/src/rosclaw/ros2_ws/src/rosclaw_agent' returned '0': PYTHONPATH=/home/pi/ros_ws/build/rosclaw_agent/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/ros_ws/install/rosclaw_agent/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../../build/rosclaw_agent build --build-base /home/pi/ros_ws/build/rosclaw_agent/build install --record /home/pi/ros_ws/build/rosclaw_agent/install.log --single-version-externally-managed install_data

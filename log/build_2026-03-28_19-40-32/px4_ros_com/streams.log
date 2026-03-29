@@ -1,0 +1,65 @@
+[2.566s] Invoking command in '/home/pi/ros_ws/build/px4_ros_com': AMENT_PREFIX_PATH=/home/pi/ros_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pi/ros_ws/install/px4_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy LD_LIBRARY_PATH=/home/pi/ros_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pi/ros_ws/install/px4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/pi/ros_ws/src/px4_ros_com -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/px4_ros_com
+[3.601s] -- The C compiler identification is GNU 13.3.0
+[4.035s] -- The CXX compiler identification is GNU 13.3.0
+[4.166s] -- Detecting C compiler ABI info
+[4.860s] -- Detecting C compiler ABI info - done
+[4.913s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.916s] -- Detecting C compile features
+[4.922s] -- Detecting C compile features - done
+[4.988s] -- Detecting CXX compiler ABI info
+[5.642s] -- Detecting CXX compiler ABI info - done
+[5.692s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[5.696s] -- Detecting CXX compile features
+[5.699s] -- Detecting CXX compile features - done
+[5.799s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[7.671s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[9.087s] -- Found builtin_interfaces: 2.0.3 (/opt/ros/jazzy/share/builtin_interfaces/cmake)
+[10.175s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[10.421s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[10.645s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[11.160s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[11.381s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[11.673s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[11.761s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[12.366s] -- Found px4_msgs: 2.0.1 (/home/pi/ros_ws/install/px4_msgs/share/px4_msgs/cmake)
+[13.014s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[14.050s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[14.139s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[16.494s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[16.863s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[17.113s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[18.005s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[18.219s] -- Found rclpy: 7.1.9 (/opt/ros/jazzy/share/rclpy/cmake)
+[18.403s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[20.311s] -- Added test 'copyright' to check source files copyright and LICENSE
+[20.478s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[20.485s] -- Configured cppcheck include dirs: /home/pi/ros_ws/src/px4_ros_com/include;$<BUILD_INTERFACE:/home/pi/ros_ws/src/px4_ros_com/include/px4_ros_com>
+[20.486s] -- Configured cppcheck exclude dirs and/or files: 
+[20.554s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[20.557s] -- Configured cpplint exclude dirs and/or files: 
+[20.576s] -- Added test 'flake8' to check Python code syntax and style conventions
+[20.580s] -- Configured 'flake8' exclude dirs and/or files: 
+[20.599s] -- Added test 'lint_cmake' to check CMake code style
+[20.616s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[20.687s] -- Added test 'uncrustify' to check C / C++ code style
+[20.688s] -- Configured uncrustify additional arguments: 
+[20.702s] -- Added test 'xmllint' to check XML markup files
+[20.754s] -- Configuring done (18.1s)
+[21.199s] -- Generating done (0.3s)
+[21.328s] -- Build files have been written to: /home/pi/ros_ws/build/px4_ros_com
+[21.426s] Invoked command in '/home/pi/ros_ws/build/px4_ros_com' returned '0': AMENT_PREFIX_PATH=/home/pi/ros_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pi/ros_ws/install/px4_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy LD_LIBRARY_PATH=/home/pi/ros_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pi/ros_ws/install/px4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/pi/ros_ws/src/px4_ros_com -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/px4_ros_com
+[21.436s] Invoking command in '/home/pi/ros_ws/build/px4_ros_com': AMENT_PREFIX_PATH=/home/pi/ros_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pi/ros_ws/install/px4_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy LD_LIBRARY_PATH=/home/pi/ros_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pi/ros_ws/install/px4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/pi/ros_ws/build/px4_ros_com -- -j4 -l4
+[22.284s] [  8%] [32mBuilding CXX object CMakeFiles/vehicle_gps_position_listener.dir/src/examples/listeners/vehicle_gps_position_listener.cpp.o[0m
+[22.289s] [ 16%] [32mBuilding CXX object CMakeFiles/frame_transforms.dir/src/lib/frame_transforms.cpp.o[0m
+[22.311s] [ 25%] [32mBuilding CXX object CMakeFiles/sensor_combined_listener.dir/src/examples/listeners/sensor_combined_listener.cpp.o[0m
+[22.334s] [ 33%] [32mBuilding CXX object CMakeFiles/debug_vect_advertiser.dir/src/examples/advertisers/debug_vect_advertiser.cpp.o[0m
+[59.761s] gmake[2]: *** [CMakeFiles/vehicle_gps_position_listener.dir/build.make:76: CMakeFiles/vehicle_gps_position_listener.dir/src/examples/listeners/vehicle_gps_position_listener.cpp.o] Interrupt
+[59.774s] gmake[2]: *** [CMakeFiles/sensor_combined_listener.dir/build.make:76: CMakeFiles/sensor_combined_listener.dir/src/examples/listeners/sensor_combined_listener.cpp.o] Interrupt
+[59.775s] gmake[2]: *** [CMakeFiles/debug_vect_advertiser.dir/build.make:76: CMakeFiles/debug_vect_advertiser.dir/src/examples/advertisers/debug_vect_advertiser.cpp.o] Interrupt
+[59.778s] gmake[2]: *** [CMakeFiles/frame_transforms.dir/build.make:76: CMakeFiles/frame_transforms.dir/src/lib/frame_transforms.cpp.o] Interrupt
+[59.779s] gmake[1]: *** [CMakeFiles/Makefile2:176: CMakeFiles/sensor_combined_listener.dir/all] Interrupt
+[59.779s] gmake[1]: *** [CMakeFiles/Makefile2:228: CMakeFiles/debug_vect_advertiser.dir/all] Interrupt
+[59.780s] gmake[1]: *** [CMakeFiles/Makefile2:150: CMakeFiles/frame_transforms.dir/all] Interrupt
+[59.780s] gmake[1]: *** [CMakeFiles/Makefile2:202: CMakeFiles/vehicle_gps_position_listener.dir/all] Interrupt
+[59.781s] gmake: *** [Makefile:146: all] Interrupt
+[59.783s] Invoked command in '/home/pi/ros_ws/build/px4_ros_com' returned '-2': AMENT_PREFIX_PATH=/home/pi/ros_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pi/ros_ws/install/px4_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy LD_LIBRARY_PATH=/home/pi/ros_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pi/ros_ws/install/px4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/pi/ros_ws/build/px4_ros_com -- -j4 -l4

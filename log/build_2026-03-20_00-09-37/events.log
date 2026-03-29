@@ -1,0 +1,6 @@
+[0.000000] (-) TimerEvent: {}
+[0.000487] (-) JobUnselected: {'identifier': 'ldlidar'}
+[0.001173] (-) JobUnselected: {'identifier': 'rosclaw_agent'}
+[0.001649] (-) JobUnselected: {'identifier': 'rosclaw_discovery'}
+[0.001730] (-) JobUnselected: {'identifier': 'rosclaw_msgs'}
+[0.002606] (-) EventReactorShutdown: {}

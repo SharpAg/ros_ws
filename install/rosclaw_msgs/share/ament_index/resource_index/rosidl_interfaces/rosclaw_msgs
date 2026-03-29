@@ -1,0 +1,4 @@
+msg/CapabilityManifest.idl
+msg/CapabilityManifest.msg
+srv/GetCapabilities.idl
+srv/GetCapabilities.srv

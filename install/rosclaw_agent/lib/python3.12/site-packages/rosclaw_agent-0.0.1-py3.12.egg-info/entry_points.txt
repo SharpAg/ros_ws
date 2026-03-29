@@ -1,0 +1,2 @@
+[console_scripts]
+agent_node = rosclaw_agent.agent_node:main

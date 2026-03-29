@@ -1,0 +1,10 @@
+[0.000000] (-) TimerEvent: {}
+[0.000494] (-) JobUnselected: {'identifier': 'ldlidar'}
+[0.000801] (-) JobUnselected: {'identifier': 'microxrcedds_agent'}
+[0.000909] (-) JobUnselected: {'identifier': 'px4_msgs'}
+[0.000987] (-) JobUnselected: {'identifier': 'px4_ros_com'}
+[0.001063] (-) JobUnselected: {'identifier': 'radar_pkg'}
+[0.001163] (-) JobUnselected: {'identifier': 'rosclaw_agent'}
+[0.001628] (-) JobUnselected: {'identifier': 'rosclaw_discovery'}
+[0.001707] (-) JobUnselected: {'identifier': 'rosclaw_msgs'}
+[0.002850] (-) EventReactorShutdown: {}

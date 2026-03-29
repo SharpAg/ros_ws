@@ -1,0 +1,35 @@
+running egg_info
+creating ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info
+writing ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/PKG-INFO
+writing dependency_links to ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/dependency_links.txt
+writing entry points to ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/entry_points.txt
+writing requirements to ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/requires.txt
+writing top-level names to ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/top_level.txt
+writing manifest file '../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/SOURCES.txt'
+reading manifest file '../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/SOURCES.txt'
+writing manifest file '../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/pi/ros_ws/build/rosclaw_discovery/build
+creating /home/pi/ros_ws/build/rosclaw_discovery/build/lib
+creating /home/pi/ros_ws/build/rosclaw_discovery/build/lib/rosclaw_discovery
+copying rosclaw_discovery/__init__.py -> /home/pi/ros_ws/build/rosclaw_discovery/build/lib/rosclaw_discovery
+copying rosclaw_discovery/discovery_node.py -> /home/pi/ros_ws/build/rosclaw_discovery/build/lib/rosclaw_discovery
+running install
+running install_lib
+creating /home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages/rosclaw_discovery
+copying /home/pi/ros_ws/build/rosclaw_discovery/build/lib/rosclaw_discovery/__init__.py -> /home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages/rosclaw_discovery
+copying /home/pi/ros_ws/build/rosclaw_discovery/build/lib/rosclaw_discovery/discovery_node.py -> /home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages/rosclaw_discovery
+byte-compiling /home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages/rosclaw_discovery/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages/rosclaw_discovery/discovery_node.py to discovery_node.cpython-312.pyc
+running install_data
+creating /home/pi/ros_ws/install/rosclaw_discovery/share/ament_index
+creating /home/pi/ros_ws/install/rosclaw_discovery/share/ament_index/resource_index
+creating /home/pi/ros_ws/install/rosclaw_discovery/share/ament_index/resource_index/packages
+copying resource/rosclaw_discovery -> /home/pi/ros_ws/install/rosclaw_discovery/share/ament_index/resource_index/packages
+copying package.xml -> /home/pi/ros_ws/install/rosclaw_discovery/share/rosclaw_discovery
+running install_egg_info
+Copying ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info to /home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages/rosclaw_discovery-0.0.1-py3.12.egg-info
+running install_scripts
+Installing discovery_node script to /home/pi/ros_ws/install/rosclaw_discovery/lib/rosclaw_discovery
+writing list of installed files to '/home/pi/ros_ws/build/rosclaw_discovery/install.log'

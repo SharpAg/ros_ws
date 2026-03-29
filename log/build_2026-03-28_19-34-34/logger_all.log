@@ -1,0 +1,841 @@
+[1.563s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'microxrcedds_agent', '--cmake-args', '-DCMAKE_BUILD_TYPE=Release']
+[1.563s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['microxrcedds_agent'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=['-DCMAKE_BUILD_TYPE=Release'], cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffffa97281d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffaa99b1a0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffaa99b1a0>>)
+[1.907s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.907s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.908s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.908s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.908s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.908s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.908s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/pi/ros_ws'
+[1.909s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.909s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.910s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.910s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.910s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.910s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.911s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.911s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.911s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[2.091s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[2.091s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[2.091s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[2.092s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[2.092s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[2.092s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[2.093s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[2.093s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[2.094s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[2.094s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[2.094s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[2.095s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[2.095s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[2.095s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[2.096s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[2.096s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[2.096s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[2.097s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[2.097s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[2.097s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[2.097s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[2.097s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[2.097s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[2.098s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[2.098s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[2.098s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[2.098s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[2.099s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[2.100s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver) by extensions ['ignore', 'ignore_ament_install']
+[2.100s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver) by extension 'ignore'
+[2.101s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver) by extension 'ignore_ament_install'
+[2.101s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver) by extensions ['colcon_pkg']
+[2.101s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver) by extension 'colcon_pkg'
+[2.101s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver) by extensions ['colcon_meta']
+[2.101s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver) by extension 'colcon_meta'
+[2.102s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver) by extensions ['ros']
+[2.102s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver) by extension 'ros'
+[2.102s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver) by extensions ['cmake', 'python']
+[2.102s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver) by extension 'cmake'
+[2.103s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver) by extension 'python'
+[2.103s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver) by extensions ['python_setup_py']
+[2.103s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver) by extension 'python_setup_py'
+[2.104s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include) by extensions ['ignore', 'ignore_ament_install']
+[2.105s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include) by extension 'ignore'
+[2.105s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include) by extension 'ignore_ament_install'
+[2.105s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include) by extensions ['colcon_pkg']
+[2.106s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include) by extension 'colcon_pkg'
+[2.106s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include) by extensions ['colcon_meta']
+[2.106s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include) by extension 'colcon_meta'
+[2.106s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include) by extensions ['ros']
+[2.106s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include) by extension 'ros'
+[2.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include) by extensions ['cmake', 'python']
+[2.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include) by extension 'cmake'
+[2.107s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include) by extension 'python'
+[2.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include) by extensions ['python_setup_py']
+[2.108s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include) by extension 'python_setup_py'
+[2.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/core) by extensions ['ignore', 'ignore_ament_install']
+[2.109s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/core) by extension 'ignore'
+[2.110s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/core) by extension 'ignore_ament_install'
+[2.110s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/core) by extensions ['colcon_pkg']
+[2.110s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/core) by extension 'colcon_pkg'
+[2.111s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/core) by extensions ['colcon_meta']
+[2.111s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/core) by extension 'colcon_meta'
+[2.111s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/core) by extensions ['ros']
+[2.111s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/core) by extension 'ros'
+[2.112s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/core) by extensions ['cmake', 'python']
+[2.112s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/core) by extension 'cmake'
+[2.112s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/core) by extension 'python'
+[2.112s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/core) by extensions ['python_setup_py']
+[2.112s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/core) by extension 'python_setup_py'
+[2.114s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/dataprocess) by extensions ['ignore', 'ignore_ament_install']
+[2.114s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/dataprocess) by extension 'ignore'
+[2.114s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/dataprocess) by extension 'ignore_ament_install'
+[2.115s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/dataprocess) by extensions ['colcon_pkg']
+[2.115s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/dataprocess) by extension 'colcon_pkg'
+[2.115s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/dataprocess) by extensions ['colcon_meta']
+[2.115s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/dataprocess) by extension 'colcon_meta'
+[2.116s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/dataprocess) by extensions ['ros']
+[2.116s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/dataprocess) by extension 'ros'
+[2.116s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/dataprocess) by extensions ['cmake', 'python']
+[2.116s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/dataprocess) by extension 'cmake'
+[2.117s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/dataprocess) by extension 'python'
+[2.117s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/dataprocess) by extensions ['python_setup_py']
+[2.117s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/dataprocess) by extension 'python_setup_py'
+[2.118s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/filter) by extensions ['ignore', 'ignore_ament_install']
+[2.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/filter) by extension 'ignore'
+[2.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/filter) by extension 'ignore_ament_install'
+[2.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/filter) by extensions ['colcon_pkg']
+[2.119s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/filter) by extension 'colcon_pkg'
+[2.120s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/filter) by extensions ['colcon_meta']
+[2.120s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/filter) by extension 'colcon_meta'
+[2.120s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/filter) by extensions ['ros']
+[2.120s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/filter) by extension 'ros'
+[2.121s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/filter) by extensions ['cmake', 'python']
+[2.121s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/filter) by extension 'cmake'
+[2.121s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/filter) by extension 'python'
+[2.121s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/filter) by extensions ['python_setup_py']
+[2.121s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/filter) by extension 'python_setup_py'
+[2.123s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/logger) by extensions ['ignore', 'ignore_ament_install']
+[2.123s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/logger) by extension 'ignore'
+[2.123s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/logger) by extension 'ignore_ament_install'
+[2.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/logger) by extensions ['colcon_pkg']
+[2.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/logger) by extension 'colcon_pkg'
+[2.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/logger) by extensions ['colcon_meta']
+[2.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/logger) by extension 'colcon_meta'
+[2.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/logger) by extensions ['ros']
+[2.124s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/logger) by extension 'ros'
+[2.125s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/logger) by extensions ['cmake', 'python']
+[2.125s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/logger) by extension 'cmake'
+[2.125s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/logger) by extension 'python'
+[2.126s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/logger) by extensions ['python_setup_py']
+[2.126s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/logger) by extension 'python_setup_py'
+[2.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/networkcom) by extensions ['ignore', 'ignore_ament_install']
+[2.127s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/networkcom) by extension 'ignore'
+[2.128s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/networkcom) by extension 'ignore_ament_install'
+[2.128s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/networkcom) by extensions ['colcon_pkg']
+[2.128s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/networkcom) by extension 'colcon_pkg'
+[2.128s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/networkcom) by extensions ['colcon_meta']
+[2.128s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/networkcom) by extension 'colcon_meta'
+[2.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/networkcom) by extensions ['ros']
+[2.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/networkcom) by extension 'ros'
+[2.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/networkcom) by extensions ['cmake', 'python']
+[2.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/networkcom) by extension 'cmake'
+[2.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/networkcom) by extension 'python'
+[2.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/networkcom) by extensions ['python_setup_py']
+[2.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/networkcom) by extension 'python_setup_py'
+[2.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/serialcom) by extensions ['ignore', 'ignore_ament_install']
+[2.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/serialcom) by extension 'ignore'
+[2.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/serialcom) by extension 'ignore_ament_install'
+[2.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/serialcom) by extensions ['colcon_pkg']
+[2.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/serialcom) by extension 'colcon_pkg'
+[2.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/serialcom) by extensions ['colcon_meta']
+[2.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/serialcom) by extension 'colcon_meta'
+[2.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/serialcom) by extensions ['ros']
+[2.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/serialcom) by extension 'ros'
+[2.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/serialcom) by extensions ['cmake', 'python']
+[2.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/serialcom) by extension 'cmake'
+[2.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/serialcom) by extension 'python'
+[2.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/serialcom) by extensions ['python_setup_py']
+[2.135s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/include/serialcom) by extension 'python_setup_py'
+[2.136s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src) by extensions ['ignore', 'ignore_ament_install']
+[2.136s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src) by extension 'ignore'
+[2.136s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src) by extension 'ignore_ament_install'
+[2.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src) by extensions ['colcon_pkg']
+[2.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src) by extension 'colcon_pkg'
+[2.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src) by extensions ['colcon_meta']
+[2.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src) by extension 'colcon_meta'
+[2.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src) by extensions ['ros']
+[2.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src) by extension 'ros'
+[2.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src) by extensions ['cmake', 'python']
+[2.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src) by extension 'cmake'
+[2.138s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src) by extension 'python'
+[2.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src) by extensions ['python_setup_py']
+[2.139s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src) by extension 'python_setup_py'
+[2.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/core) by extensions ['ignore', 'ignore_ament_install']
+[2.140s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/core) by extension 'ignore'
+[2.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/core) by extension 'ignore_ament_install'
+[2.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/core) by extensions ['colcon_pkg']
+[2.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/core) by extension 'colcon_pkg'
+[2.141s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/core) by extensions ['colcon_meta']
+[2.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/core) by extension 'colcon_meta'
+[2.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/core) by extensions ['ros']
+[2.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/core) by extension 'ros'
+[2.142s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/core) by extensions ['cmake', 'python']
+[2.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/core) by extension 'cmake'
+[2.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/core) by extension 'python'
+[2.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/core) by extensions ['python_setup_py']
+[2.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/core) by extension 'python_setup_py'
+[2.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/dataprocess) by extensions ['ignore', 'ignore_ament_install']
+[2.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/dataprocess) by extension 'ignore'
+[2.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/dataprocess) by extension 'ignore_ament_install'
+[2.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/dataprocess) by extensions ['colcon_pkg']
+[2.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/dataprocess) by extension 'colcon_pkg'
+[2.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/dataprocess) by extensions ['colcon_meta']
+[2.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/dataprocess) by extension 'colcon_meta'
+[2.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/dataprocess) by extensions ['ros']
+[2.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/dataprocess) by extension 'ros'
+[2.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/dataprocess) by extensions ['cmake', 'python']
+[2.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/dataprocess) by extension 'cmake'
+[2.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/dataprocess) by extension 'python'
+[2.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/dataprocess) by extensions ['python_setup_py']
+[2.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/dataprocess) by extension 'python_setup_py'
+[2.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/filter) by extensions ['ignore', 'ignore_ament_install']
+[2.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/filter) by extension 'ignore'
+[2.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/filter) by extension 'ignore_ament_install'
+[2.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/filter) by extensions ['colcon_pkg']
+[2.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/filter) by extension 'colcon_pkg'
+[2.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/filter) by extensions ['colcon_meta']
+[2.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/filter) by extension 'colcon_meta'
+[2.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/filter) by extensions ['ros']
+[2.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/filter) by extension 'ros'
+[2.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/filter) by extensions ['cmake', 'python']
+[2.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/filter) by extension 'cmake'
+[2.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/filter) by extension 'python'
+[2.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/filter) by extensions ['python_setup_py']
+[2.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/filter) by extension 'python_setup_py'
+[2.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/logger) by extensions ['ignore', 'ignore_ament_install']
+[2.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/logger) by extension 'ignore'
+[2.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/logger) by extension 'ignore_ament_install'
+[2.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/logger) by extensions ['colcon_pkg']
+[2.154s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/logger) by extension 'colcon_pkg'
+[2.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/logger) by extensions ['colcon_meta']
+[2.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/logger) by extension 'colcon_meta'
+[2.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/logger) by extensions ['ros']
+[2.155s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/logger) by extension 'ros'
+[2.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/logger) by extensions ['cmake', 'python']
+[2.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/logger) by extension 'cmake'
+[2.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/logger) by extension 'python'
+[2.156s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/logger) by extensions ['python_setup_py']
+[2.157s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/logger) by extension 'python_setup_py'
+[2.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/networkcom) by extensions ['ignore', 'ignore_ament_install']
+[2.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/networkcom) by extension 'ignore'
+[2.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/networkcom) by extension 'ignore_ament_install'
+[2.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/networkcom) by extensions ['colcon_pkg']
+[2.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/networkcom) by extension 'colcon_pkg'
+[2.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/networkcom) by extensions ['colcon_meta']
+[2.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/networkcom) by extension 'colcon_meta'
+[2.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/networkcom) by extensions ['ros']
+[2.160s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/networkcom) by extension 'ros'
+[2.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/networkcom) by extensions ['cmake', 'python']
+[2.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/networkcom) by extension 'cmake'
+[2.161s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/networkcom) by extension 'python'
+[2.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/networkcom) by extensions ['python_setup_py']
+[2.162s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/networkcom) by extension 'python_setup_py'
+[2.163s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/serialcom) by extensions ['ignore', 'ignore_ament_install']
+[2.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/serialcom) by extension 'ignore'
+[2.164s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/serialcom) by extension 'ignore_ament_install'
+[2.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/serialcom) by extensions ['colcon_pkg']
+[2.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/serialcom) by extension 'colcon_pkg'
+[2.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/serialcom) by extensions ['colcon_meta']
+[2.165s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/serialcom) by extension 'colcon_meta'
+[2.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/serialcom) by extensions ['ros']
+[2.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/serialcom) by extension 'ros'
+[2.166s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/serialcom) by extensions ['cmake', 'python']
+[2.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/serialcom) by extension 'cmake'
+[2.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/serialcom) by extension 'python'
+[2.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/serialcom) by extensions ['python_setup_py']
+[2.167s] Level 1:colcon.colcon_core.package_identification:_identify(src/ldlidar_driver/src/serialcom) by extension 'python_setup_py'
+[2.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_agent) by extensions ['ignore', 'ignore_ament_install']
+[2.168s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_agent) by extension 'ignore'
+[2.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_agent) by extension 'ignore_ament_install'
+[2.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_agent) by extensions ['colcon_pkg']
+[2.169s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_agent) by extension 'colcon_pkg'
+[2.173s] INFO:colcon.colcon_metadata.metadata.colcon_pkg:Setting type 'cmake' of package 'src/micro_ros_agent' from colcon.pkg
+[2.173s] INFO:colcon.colcon_metadata.metadata.colcon_pkg:Setting name 'microxrcedds_agent' of package 'src/micro_ros_agent' from colcon.pkg
+[2.174s] DEBUG:colcon.colcon_core.package_identification:Package 'src/micro_ros_agent' with type 'cmake' and name 'microxrcedds_agent'
+[2.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['ignore', 'ignore_ament_install']
+[2.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'ignore'
+[2.175s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'ignore_ament_install'
+[2.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['colcon_pkg']
+[2.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'colcon_pkg'
+[2.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['colcon_meta']
+[2.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'colcon_meta'
+[2.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['ros']
+[2.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'ros'
+[2.196s] DEBUG:colcon.colcon_core.package_identification:Package 'src/px4_msgs' with type 'ros.ament_cmake' and name 'px4_msgs'
+[2.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_ros_com) by extensions ['ignore', 'ignore_ament_install']
+[2.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_ros_com) by extension 'ignore'
+[2.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_ros_com) by extension 'ignore_ament_install'
+[2.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_ros_com) by extensions ['colcon_pkg']
+[2.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_ros_com) by extension 'colcon_pkg'
+[2.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_ros_com) by extensions ['colcon_meta']
+[2.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_ros_com) by extension 'colcon_meta'
+[2.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_ros_com) by extensions ['ros']
+[2.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_ros_com) by extension 'ros'
+[2.206s] DEBUG:colcon.colcon_core.package_identification:Package 'src/px4_ros_com' with type 'ros.ament_cmake' and name 'px4_ros_com'
+[2.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_pkg) by extensions ['ignore', 'ignore_ament_install']
+[2.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_pkg) by extension 'ignore'
+[2.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_pkg) by extension 'ignore_ament_install'
+[2.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_pkg) by extensions ['colcon_pkg']
+[2.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_pkg) by extension 'colcon_pkg'
+[2.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_pkg) by extensions ['colcon_meta']
+[2.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_pkg) by extension 'colcon_meta'
+[2.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_pkg) by extensions ['ros']
+[2.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/radar_pkg) by extension 'ros'
+[2.212s] DEBUG:colcon.colcon_core.package_identification:Package 'src/radar_pkg' with type 'ros.ament_python' and name 'radar_pkg'
+[2.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app) by extensions ['ignore', 'ignore_ament_install']
+[2.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app) by extension 'ignore'
+[2.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app) by extension 'ignore_ament_install'
+[2.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app) by extensions ['colcon_pkg']
+[2.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app) by extension 'colcon_pkg'
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app) by extensions ['colcon_meta']
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app) by extension 'colcon_meta'
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app) by extensions ['ros']
+[2.215s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app) by extension 'ros'
+[2.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app) by extensions ['cmake', 'python']
+[2.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app) by extension 'cmake'
+[2.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app) by extension 'python'
+[2.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app) by extensions ['python_setup_py']
+[2.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app) by extension 'python_setup_py'
+[2.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src) by extensions ['ignore', 'ignore_ament_install']
+[2.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src) by extension 'ignore'
+[2.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src) by extension 'ignore_ament_install'
+[2.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src) by extensions ['colcon_pkg']
+[2.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src) by extension 'colcon_pkg'
+[2.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src) by extensions ['colcon_meta']
+[2.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src) by extension 'colcon_meta'
+[2.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src) by extensions ['ros']
+[2.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src) by extension 'ros'
+[2.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src) by extensions ['cmake', 'python']
+[2.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src) by extension 'cmake'
+[2.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src) by extension 'python'
+[2.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src) by extensions ['python_setup_py']
+[2.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src) by extension 'python_setup_py'
+[2.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src/ldlidar) by extensions ['ignore', 'ignore_ament_install']
+[2.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src/ldlidar) by extension 'ignore'
+[2.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src/ldlidar) by extension 'ignore_ament_install'
+[2.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src/ldlidar) by extensions ['colcon_pkg']
+[2.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src/ldlidar) by extension 'colcon_pkg'
+[2.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src/ldlidar) by extensions ['colcon_meta']
+[2.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src/ldlidar) by extension 'colcon_meta'
+[2.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src/ldlidar) by extensions ['ros']
+[2.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_app/src/ldlidar) by extension 'ros'
+[2.227s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros2_app/src/ldlidar' with type 'ros.ament_cmake' and name 'ldlidar'
+[2.229s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw) by extensions ['ignore', 'ignore_ament_install']
+[2.229s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw) by extension 'ignore'
+[2.229s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw) by extension 'ignore_ament_install'
+[2.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw) by extensions ['colcon_pkg']
+[2.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw) by extension 'colcon_pkg'
+[2.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw) by extensions ['colcon_meta']
+[2.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw) by extension 'colcon_meta'
+[2.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw) by extensions ['ros']
+[2.230s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw) by extension 'ros'
+[2.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw) by extensions ['cmake', 'python']
+[2.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw) by extension 'cmake'
+[2.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw) by extension 'python'
+[2.231s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw) by extensions ['python_setup_py']
+[2.232s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw) by extension 'python_setup_py'
+[2.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/assets) by extensions ['ignore', 'ignore_ament_install']
+[2.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/assets) by extension 'ignore'
+[2.233s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/assets) by extension 'ignore_ament_install'
+[2.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/assets) by extensions ['colcon_pkg']
+[2.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/assets) by extension 'colcon_pkg'
+[2.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/assets) by extensions ['colcon_meta']
+[2.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/assets) by extension 'colcon_meta'
+[2.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/assets) by extensions ['ros']
+[2.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/assets) by extension 'ros'
+[2.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/assets) by extensions ['cmake', 'python']
+[2.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/assets) by extension 'cmake'
+[2.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/assets) by extension 'python'
+[2.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/assets) by extensions ['python_setup_py']
+[2.236s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/assets) by extension 'python_setup_py'
+[2.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docker) by extensions ['ignore', 'ignore_ament_install']
+[2.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docker) by extension 'ignore'
+[2.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docker) by extension 'ignore_ament_install'
+[2.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docker) by extensions ['colcon_pkg']
+[2.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docker) by extension 'colcon_pkg'
+[2.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docker) by extensions ['colcon_meta']
+[2.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docker) by extension 'colcon_meta'
+[2.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docker) by extensions ['ros']
+[2.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docker) by extension 'ros'
+[2.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docker) by extensions ['cmake', 'python']
+[2.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docker) by extension 'cmake'
+[2.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docker) by extension 'python'
+[2.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docker) by extensions ['python_setup_py']
+[2.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docker) by extension 'python_setup_py'
+[2.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docs) by extensions ['ignore', 'ignore_ament_install']
+[2.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docs) by extension 'ignore'
+[2.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docs) by extension 'ignore_ament_install'
+[2.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docs) by extensions ['colcon_pkg']
+[2.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docs) by extension 'colcon_pkg'
+[2.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docs) by extensions ['colcon_meta']
+[2.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docs) by extension 'colcon_meta'
+[2.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docs) by extensions ['ros']
+[2.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docs) by extension 'ros'
+[2.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docs) by extensions ['cmake', 'python']
+[2.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docs) by extension 'cmake'
+[2.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docs) by extension 'python'
+[2.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docs) by extensions ['python_setup_py']
+[2.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/docs) by extension 'python_setup_py'
+[2.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples) by extensions ['ignore', 'ignore_ament_install']
+[2.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples) by extension 'ignore'
+[2.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples) by extension 'ignore_ament_install'
+[2.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples) by extensions ['colcon_pkg']
+[2.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples) by extension 'colcon_pkg'
+[2.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples) by extensions ['colcon_meta']
+[2.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples) by extension 'colcon_meta'
+[2.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples) by extensions ['ros']
+[2.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples) by extension 'ros'
+[2.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples) by extensions ['cmake', 'python']
+[2.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples) by extension 'cmake'
+[2.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples) by extension 'python'
+[2.248s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples) by extensions ['python_setup_py']
+[2.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples) by extension 'python_setup_py'
+[2.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/arm-control) by extensions ['ignore', 'ignore_ament_install']
+[2.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/arm-control) by extension 'ignore'
+[2.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/arm-control) by extension 'ignore_ament_install'
+[2.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/arm-control) by extensions ['colcon_pkg']
+[2.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/arm-control) by extension 'colcon_pkg'
+[2.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/arm-control) by extensions ['colcon_meta']
+[2.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/arm-control) by extension 'colcon_meta'
+[2.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/arm-control) by extensions ['ros']
+[2.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/arm-control) by extension 'ros'
+[2.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/arm-control) by extensions ['cmake', 'python']
+[2.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/arm-control) by extension 'cmake'
+[2.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/arm-control) by extension 'python'
+[2.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/arm-control) by extensions ['python_setup_py']
+[2.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/arm-control) by extension 'python_setup_py'
+[2.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/fleet-patrol) by extensions ['ignore', 'ignore_ament_install']
+[2.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/fleet-patrol) by extension 'ignore'
+[2.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/fleet-patrol) by extension 'ignore_ament_install'
+[2.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/fleet-patrol) by extensions ['colcon_pkg']
+[2.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/fleet-patrol) by extension 'colcon_pkg'
+[2.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/fleet-patrol) by extensions ['colcon_meta']
+[2.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/fleet-patrol) by extension 'colcon_meta'
+[2.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/fleet-patrol) by extensions ['ros']
+[2.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/fleet-patrol) by extension 'ros'
+[2.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/fleet-patrol) by extensions ['cmake', 'python']
+[2.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/fleet-patrol) by extension 'cmake'
+[2.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/fleet-patrol) by extension 'python'
+[2.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/fleet-patrol) by extensions ['python_setup_py']
+[2.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/fleet-patrol) by extension 'python_setup_py'
+[2.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/turtlebot-chat) by extensions ['ignore', 'ignore_ament_install']
+[2.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/turtlebot-chat) by extension 'ignore'
+[2.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/turtlebot-chat) by extension 'ignore_ament_install'
+[2.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/turtlebot-chat) by extensions ['colcon_pkg']
+[2.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/turtlebot-chat) by extension 'colcon_pkg'
+[2.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/turtlebot-chat) by extensions ['colcon_meta']
+[2.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/turtlebot-chat) by extension 'colcon_meta'
+[2.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/turtlebot-chat) by extensions ['ros']
+[2.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/turtlebot-chat) by extension 'ros'
+[2.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/turtlebot-chat) by extensions ['cmake', 'python']
+[2.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/turtlebot-chat) by extension 'cmake'
+[2.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/turtlebot-chat) by extension 'python'
+[2.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/turtlebot-chat) by extensions ['python_setup_py']
+[2.262s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/examples/turtlebot-chat) by extension 'python_setup_py'
+[2.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions) by extensions ['ignore', 'ignore_ament_install']
+[2.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions) by extension 'ignore'
+[2.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions) by extension 'ignore_ament_install'
+[2.264s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions) by extensions ['colcon_pkg']
+[2.264s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions) by extension 'colcon_pkg'
+[2.264s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions) by extensions ['colcon_meta']
+[2.264s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions) by extension 'colcon_meta'
+[2.264s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions) by extensions ['ros']
+[2.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions) by extension 'ros'
+[2.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions) by extensions ['cmake', 'python']
+[2.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions) by extension 'cmake'
+[2.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions) by extension 'python'
+[2.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions) by extensions ['python_setup_py']
+[2.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions) by extension 'python_setup_py'
+[2.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-canvas) by extensions ['ignore', 'ignore_ament_install']
+[2.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-canvas) by extension 'ignore'
+[2.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-canvas) by extension 'ignore_ament_install'
+[2.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-canvas) by extensions ['colcon_pkg']
+[2.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-canvas) by extension 'colcon_pkg'
+[2.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-canvas) by extensions ['colcon_meta']
+[2.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-canvas) by extension 'colcon_meta'
+[2.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-canvas) by extensions ['ros']
+[2.269s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-canvas) by extension 'ros'
+[2.270s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-canvas) by extensions ['cmake', 'python']
+[2.270s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-canvas) by extension 'cmake'
+[2.270s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-canvas) by extension 'python'
+[2.270s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-canvas) by extensions ['python_setup_py']
+[2.270s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-canvas) by extension 'python_setup_py'
+[2.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin) by extensions ['ignore', 'ignore_ament_install']
+[2.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin) by extension 'ignore'
+[2.272s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin) by extension 'ignore_ament_install'
+[2.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin) by extensions ['colcon_pkg']
+[2.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin) by extension 'colcon_pkg'
+[2.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin) by extensions ['colcon_meta']
+[2.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin) by extension 'colcon_meta'
+[2.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin) by extensions ['ros']
+[2.273s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin) by extension 'ros'
+[2.274s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin) by extensions ['cmake', 'python']
+[2.274s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin) by extension 'cmake'
+[2.274s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin) by extension 'python'
+[2.275s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin) by extensions ['python_setup_py']
+[2.275s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin) by extension 'python_setup_py'
+[2.276s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills) by extensions ['ignore', 'ignore_ament_install']
+[2.276s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills) by extension 'ignore'
+[2.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills) by extension 'ignore_ament_install'
+[2.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills) by extensions ['colcon_pkg']
+[2.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills) by extension 'colcon_pkg'
+[2.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills) by extensions ['colcon_meta']
+[2.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills) by extension 'colcon_meta'
+[2.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills) by extensions ['ros']
+[2.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills) by extension 'ros'
+[2.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills) by extensions ['cmake', 'python']
+[2.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills) by extension 'cmake'
+[2.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills) by extension 'python'
+[2.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills) by extensions ['python_setup_py']
+[2.279s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills) by extension 'python_setup_py'
+[2.280s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/check-status) by extensions ['ignore', 'ignore_ament_install']
+[2.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/check-status) by extension 'ignore'
+[2.281s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/check-status) by extension 'ignore_ament_install'
+[2.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/check-status) by extensions ['colcon_pkg']
+[2.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/check-status) by extension 'colcon_pkg'
+[2.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/check-status) by extensions ['colcon_meta']
+[2.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/check-status) by extension 'colcon_meta'
+[2.282s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/check-status) by extensions ['ros']
+[2.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/check-status) by extension 'ros'
+[2.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/check-status) by extensions ['cmake', 'python']
+[2.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/check-status) by extension 'cmake'
+[2.283s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/check-status) by extension 'python'
+[2.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/check-status) by extensions ['python_setup_py']
+[2.284s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/check-status) by extension 'python_setup_py'
+[2.285s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/navigate-to) by extensions ['ignore', 'ignore_ament_install']
+[2.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/navigate-to) by extension 'ignore'
+[2.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/navigate-to) by extension 'ignore_ament_install'
+[2.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/navigate-to) by extensions ['colcon_pkg']
+[2.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/navigate-to) by extension 'colcon_pkg'
+[2.287s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/navigate-to) by extensions ['colcon_meta']
+[2.287s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/navigate-to) by extension 'colcon_meta'
+[2.287s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/navigate-to) by extensions ['ros']
+[2.287s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/navigate-to) by extension 'ros'
+[2.288s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/navigate-to) by extensions ['cmake', 'python']
+[2.288s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/navigate-to) by extension 'cmake'
+[2.288s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/navigate-to) by extension 'python'
+[2.288s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/navigate-to) by extensions ['python_setup_py']
+[2.288s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/navigate-to) by extension 'python_setup_py'
+[2.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/pick-object) by extensions ['ignore', 'ignore_ament_install']
+[2.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/pick-object) by extension 'ignore'
+[2.290s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/pick-object) by extension 'ignore_ament_install'
+[2.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/pick-object) by extensions ['colcon_pkg']
+[2.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/pick-object) by extension 'colcon_pkg'
+[2.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/pick-object) by extensions ['colcon_meta']
+[2.291s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/pick-object) by extension 'colcon_meta'
+[2.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/pick-object) by extensions ['ros']
+[2.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/pick-object) by extension 'ros'
+[2.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/pick-object) by extensions ['cmake', 'python']
+[2.292s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/pick-object) by extension 'cmake'
+[2.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/pick-object) by extension 'python'
+[2.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/pick-object) by extensions ['python_setup_py']
+[2.293s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/pick-object) by extension 'python_setup_py'
+[2.294s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/take-photo) by extensions ['ignore', 'ignore_ament_install']
+[2.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/take-photo) by extension 'ignore'
+[2.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/take-photo) by extension 'ignore_ament_install'
+[2.295s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/take-photo) by extensions ['colcon_pkg']
+[2.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/take-photo) by extension 'colcon_pkg'
+[2.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/take-photo) by extensions ['colcon_meta']
+[2.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/take-photo) by extension 'colcon_meta'
+[2.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/take-photo) by extensions ['ros']
+[2.296s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/take-photo) by extension 'ros'
+[2.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/take-photo) by extensions ['cmake', 'python']
+[2.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/take-photo) by extension 'cmake'
+[2.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/take-photo) by extension 'python'
+[2.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/take-photo) by extensions ['python_setup_py']
+[2.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/skills/take-photo) by extension 'python_setup_py'
+[2.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src) by extensions ['ignore', 'ignore_ament_install']
+[2.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src) by extension 'ignore'
+[2.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src) by extension 'ignore_ament_install'
+[2.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src) by extensions ['colcon_pkg']
+[2.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src) by extension 'colcon_pkg'
+[2.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src) by extensions ['colcon_meta']
+[2.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src) by extension 'colcon_meta'
+[2.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src) by extensions ['ros']
+[2.301s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src) by extension 'ros'
+[2.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src) by extensions ['cmake', 'python']
+[2.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src) by extension 'cmake'
+[2.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src) by extension 'python'
+[2.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src) by extensions ['python_setup_py']
+[2.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src) by extension 'python_setup_py'
+[2.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/commands) by extensions ['ignore', 'ignore_ament_install']
+[2.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/commands) by extension 'ignore'
+[2.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/commands) by extension 'ignore_ament_install'
+[2.305s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/commands) by extensions ['colcon_pkg']
+[2.305s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/commands) by extension 'colcon_pkg'
+[2.305s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/commands) by extensions ['colcon_meta']
+[2.305s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/commands) by extension 'colcon_meta'
+[2.305s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/commands) by extensions ['ros']
+[2.306s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/commands) by extension 'ros'
+[2.306s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/commands) by extensions ['cmake', 'python']
+[2.306s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/commands) by extension 'cmake'
+[2.306s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/commands) by extension 'python'
+[2.307s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/commands) by extensions ['python_setup_py']
+[2.307s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/commands) by extension 'python_setup_py'
+[2.308s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/context) by extensions ['ignore', 'ignore_ament_install']
+[2.308s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/context) by extension 'ignore'
+[2.309s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/context) by extension 'ignore_ament_install'
+[2.309s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/context) by extensions ['colcon_pkg']
+[2.309s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/context) by extension 'colcon_pkg'
+[2.309s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/context) by extensions ['colcon_meta']
+[2.310s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/context) by extension 'colcon_meta'
+[2.310s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/context) by extensions ['ros']
+[2.310s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/context) by extension 'ros'
+[2.311s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/context) by extensions ['cmake', 'python']
+[2.311s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/context) by extension 'cmake'
+[2.311s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/context) by extension 'python'
+[2.311s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/context) by extensions ['python_setup_py']
+[2.311s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/context) by extension 'python_setup_py'
+[2.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/safety) by extensions ['ignore', 'ignore_ament_install']
+[2.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/safety) by extension 'ignore'
+[2.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/safety) by extension 'ignore_ament_install'
+[2.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/safety) by extensions ['colcon_pkg']
+[2.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/safety) by extension 'colcon_pkg'
+[2.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/safety) by extensions ['colcon_meta']
+[2.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/safety) by extension 'colcon_meta'
+[2.315s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/safety) by extensions ['ros']
+[2.315s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/safety) by extension 'ros'
+[2.315s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/safety) by extensions ['cmake', 'python']
+[2.315s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/safety) by extension 'cmake'
+[2.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/safety) by extension 'python'
+[2.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/safety) by extensions ['python_setup_py']
+[2.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/safety) by extension 'python_setup_py'
+[2.317s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/tools) by extensions ['ignore', 'ignore_ament_install']
+[2.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/tools) by extension 'ignore'
+[2.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/tools) by extension 'ignore_ament_install'
+[2.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/tools) by extensions ['colcon_pkg']
+[2.319s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/tools) by extension 'colcon_pkg'
+[2.319s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/tools) by extensions ['colcon_meta']
+[2.319s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/tools) by extension 'colcon_meta'
+[2.319s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/tools) by extensions ['ros']
+[2.319s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/tools) by extension 'ros'
+[2.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/tools) by extensions ['cmake', 'python']
+[2.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/tools) by extension 'cmake'
+[2.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/tools) by extension 'python'
+[2.321s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/tools) by extensions ['python_setup_py']
+[2.321s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/tools) by extension 'python_setup_py'
+[2.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport) by extensions ['ignore', 'ignore_ament_install']
+[2.322s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport) by extension 'ignore'
+[2.323s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport) by extension 'ignore_ament_install'
+[2.323s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport) by extensions ['colcon_pkg']
+[2.323s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport) by extension 'colcon_pkg'
+[2.323s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport) by extensions ['colcon_meta']
+[2.324s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport) by extension 'colcon_meta'
+[2.324s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport) by extensions ['ros']
+[2.324s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport) by extension 'ros'
+[2.325s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport) by extensions ['cmake', 'python']
+[2.325s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport) by extension 'cmake'
+[2.325s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport) by extension 'python'
+[2.325s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport) by extensions ['python_setup_py']
+[2.325s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport) by extension 'python_setup_py'
+[2.327s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/local) by extensions ['ignore', 'ignore_ament_install']
+[2.327s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/local) by extension 'ignore'
+[2.327s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/local) by extension 'ignore_ament_install'
+[2.328s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/local) by extensions ['colcon_pkg']
+[2.328s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/local) by extension 'colcon_pkg'
+[2.328s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/local) by extensions ['colcon_meta']
+[2.328s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/local) by extension 'colcon_meta'
+[2.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/local) by extensions ['ros']
+[2.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/local) by extension 'ros'
+[2.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/local) by extensions ['cmake', 'python']
+[2.329s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/local) by extension 'cmake'
+[2.330s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/local) by extension 'python'
+[2.330s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/local) by extensions ['python_setup_py']
+[2.330s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/local) by extension 'python_setup_py'
+[2.331s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/rosbridge) by extensions ['ignore', 'ignore_ament_install']
+[2.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/rosbridge) by extension 'ignore'
+[2.332s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/rosbridge) by extension 'ignore_ament_install'
+[2.333s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/rosbridge) by extensions ['colcon_pkg']
+[2.333s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/rosbridge) by extension 'colcon_pkg'
+[2.333s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/rosbridge) by extensions ['colcon_meta']
+[2.333s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/rosbridge) by extension 'colcon_meta'
+[2.333s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/rosbridge) by extensions ['ros']
+[2.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/rosbridge) by extension 'ros'
+[2.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/rosbridge) by extensions ['cmake', 'python']
+[2.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/rosbridge) by extension 'cmake'
+[2.334s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/rosbridge) by extension 'python'
+[2.335s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/rosbridge) by extensions ['python_setup_py']
+[2.335s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/rosbridge) by extension 'python_setup_py'
+[2.336s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/webrtc) by extensions ['ignore', 'ignore_ament_install']
+[2.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/webrtc) by extension 'ignore'
+[2.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/webrtc) by extension 'ignore_ament_install'
+[2.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/webrtc) by extensions ['colcon_pkg']
+[2.337s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/webrtc) by extension 'colcon_pkg'
+[2.338s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/webrtc) by extensions ['colcon_meta']
+[2.338s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/webrtc) by extension 'colcon_meta'
+[2.338s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/webrtc) by extensions ['ros']
+[2.338s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/webrtc) by extension 'ros'
+[2.339s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/webrtc) by extensions ['cmake', 'python']
+[2.339s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/webrtc) by extension 'cmake'
+[2.339s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/webrtc) by extension 'python'
+[2.339s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/webrtc) by extensions ['python_setup_py']
+[2.339s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/extensions/openclaw-plugin/src/transport/webrtc) by extension 'python_setup_py'
+[2.341s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws) by extensions ['ignore', 'ignore_ament_install']
+[2.341s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws) by extension 'ignore'
+[2.341s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws) by extension 'ignore_ament_install'
+[2.342s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws) by extensions ['colcon_pkg']
+[2.342s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws) by extension 'colcon_pkg'
+[2.342s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws) by extensions ['colcon_meta']
+[2.342s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws) by extension 'colcon_meta'
+[2.342s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws) by extensions ['ros']
+[2.343s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws) by extension 'ros'
+[2.343s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws) by extensions ['cmake', 'python']
+[2.343s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws) by extension 'cmake'
+[2.343s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws) by extension 'python'
+[2.344s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws) by extensions ['python_setup_py']
+[2.344s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws) by extension 'python_setup_py'
+[2.345s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src) by extensions ['ignore', 'ignore_ament_install']
+[2.345s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src) by extension 'ignore'
+[2.346s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src) by extension 'ignore_ament_install'
+[2.346s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src) by extensions ['colcon_pkg']
+[2.346s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src) by extension 'colcon_pkg'
+[2.346s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src) by extensions ['colcon_meta']
+[2.346s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src) by extension 'colcon_meta'
+[2.347s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src) by extensions ['ros']
+[2.347s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src) by extension 'ros'
+[2.347s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src) by extensions ['cmake', 'python']
+[2.347s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src) by extension 'cmake'
+[2.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src) by extension 'python'
+[2.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src) by extensions ['python_setup_py']
+[2.348s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src) by extension 'python_setup_py'
+[2.349s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_agent) by extensions ['ignore', 'ignore_ament_install']
+[2.350s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_agent) by extension 'ignore'
+[2.350s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_agent) by extension 'ignore_ament_install'
+[2.350s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_agent) by extensions ['colcon_pkg']
+[2.350s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_agent) by extension 'colcon_pkg'
+[2.351s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_agent) by extensions ['colcon_meta']
+[2.351s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_agent) by extension 'colcon_meta'
+[2.351s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_agent) by extensions ['ros']
+[2.351s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_agent) by extension 'ros'
+[2.355s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rosclaw/ros2_ws/src/rosclaw_agent' with type 'ros.ament_python' and name 'rosclaw_agent'
+[2.356s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_discovery) by extensions ['ignore', 'ignore_ament_install']
+[2.357s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_discovery) by extension 'ignore'
+[2.357s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_discovery) by extension 'ignore_ament_install'
+[2.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_discovery) by extensions ['colcon_pkg']
+[2.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_discovery) by extension 'colcon_pkg'
+[2.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_discovery) by extensions ['colcon_meta']
+[2.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_discovery) by extension 'colcon_meta'
+[2.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_discovery) by extensions ['ros']
+[2.358s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_discovery) by extension 'ros'
+[2.362s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rosclaw/ros2_ws/src/rosclaw_discovery' with type 'ros.ament_python' and name 'rosclaw_discovery'
+[2.363s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_msgs) by extensions ['ignore', 'ignore_ament_install']
+[2.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_msgs) by extension 'ignore'
+[2.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_msgs) by extension 'ignore_ament_install'
+[2.364s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_msgs) by extensions ['colcon_pkg']
+[2.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_msgs) by extension 'colcon_pkg'
+[2.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_msgs) by extensions ['colcon_meta']
+[2.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_msgs) by extension 'colcon_meta'
+[2.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_msgs) by extensions ['ros']
+[2.365s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/ros2_ws/src/rosclaw_msgs) by extension 'ros'
+[2.369s] DEBUG:colcon.colcon_core.package_identification:Package 'src/rosclaw/ros2_ws/src/rosclaw_msgs' with type 'ros.ament_cmake' and name 'rosclaw_msgs'
+[2.370s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/scripts) by extensions ['ignore', 'ignore_ament_install']
+[2.370s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/scripts) by extension 'ignore'
+[2.371s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/scripts) by extension 'ignore_ament_install'
+[2.371s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/scripts) by extensions ['colcon_pkg']
+[2.371s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/scripts) by extension 'colcon_pkg'
+[2.371s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/scripts) by extensions ['colcon_meta']
+[2.371s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/scripts) by extension 'colcon_meta'
+[2.372s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/scripts) by extensions ['ros']
+[2.372s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/scripts) by extension 'ros'
+[2.372s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/scripts) by extensions ['cmake', 'python']
+[2.372s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/scripts) by extension 'cmake'
+[2.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/scripts) by extension 'python'
+[2.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/scripts) by extensions ['python_setup_py']
+[2.373s] Level 1:colcon.colcon_core.package_identification:_identify(src/rosclaw/scripts) by extension 'python_setup_py'
+[2.373s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[2.373s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[2.374s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[2.374s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[2.374s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[2.511s] INFO:colcon.colcon_metadata.metadata.colcon_pkg:Updating descriptor of package 'src/micro_ros_agent' from colcon.pkg: {'name': 'microxrcedds_agent', 'type': 'cmake', 'dependencies': ['fastcdr', 'fastrtps'], 'cmake-args': ['-DUAGENT_ISOLATED_INSTALL=OFF', '-DUAGENT_USE_SYSTEM_FASTCDR=ON', '-DUAGENT_USE_SYSTEM_FASTDDS=ON']}
+[2.522s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'ldlidar' in 'src/ros2_app/src/ldlidar'
+[2.522s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'px4_msgs' in 'src/px4_msgs'
+[2.523s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'radar_pkg' in 'src/radar_pkg'
+[2.523s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'rosclaw_agent' in 'src/rosclaw/ros2_ws/src/rosclaw_agent'
+[2.523s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'rosclaw_msgs' in 'src/rosclaw/ros2_ws/src/rosclaw_msgs'
+[2.523s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'px4_ros_com' in 'src/px4_ros_com'
+[2.523s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'rosclaw_discovery' in 'src/rosclaw/ros2_ws/src/rosclaw_discovery'
+[2.526s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[2.526s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[2.555s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 292 installed packages in /opt/ros/jazzy
+[2.560s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[3.000s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_args' from command line to '['-DCMAKE_BUILD_TYPE=Release']'
+[3.000s] Level 5:colcon.colcon_core.verb:extend package 'microxrcedds_agent' build argument 'cmake_args' from package metadata with '['-DUAGENT_ISOLATED_INSTALL=OFF', '-DUAGENT_USE_SYSTEM_FASTCDR=ON', '-DUAGENT_USE_SYSTEM_FASTDDS=ON']'
+[3.000s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_target' from command line to 'None'
+[3.000s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.000s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_clean_cache' from command line to 'False'
+[3.000s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_clean_first' from command line to 'False'
+[3.001s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'cmake_force_configure' from command line to 'False'
+[3.001s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'ament_cmake_args' from command line to 'None'
+[3.001s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'catkin_cmake_args' from command line to 'None'
+[3.001s] Level 5:colcon.colcon_core.verb:set package 'microxrcedds_agent' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.001s] DEBUG:colcon.colcon_core.verb:Building package 'microxrcedds_agent' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/pi/ros_ws/build/microxrcedds_agent', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DCMAKE_BUILD_TYPE=Release', '-DUAGENT_ISOLATED_INSTALL=OFF', '-DUAGENT_USE_SYSTEM_FASTCDR=ON', '-DUAGENT_USE_SYSTEM_FASTDDS=ON'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/pi/ros_ws/install/microxrcedds_agent', 'merge_install': False, 'path': '/home/pi/ros_ws/src/micro_ros_agent', 'symlink_install': False, 'test_result_base': None}
+[3.002s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[3.005s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[3.007s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/pi/ros_ws/src/micro_ros_agent'
+[3.031s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[3.032s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.032s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.087s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pi/ros_ws/build/microxrcedds_agent': /usr/bin/cmake --build /home/pi/ros_ws/build/microxrcedds_agent -- -j4 -l4
+[316.249s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pi/ros_ws/build/microxrcedds_agent' returned '0': /usr/bin/cmake --build /home/pi/ros_ws/build/microxrcedds_agent -- -j4 -l4
+[316.333s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/pi/ros_ws/build/microxrcedds_agent': /usr/bin/cmake --install /home/pi/ros_ws/build/microxrcedds_agent
+[316.663s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(microxrcedds_agent)
+[316.665s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/pi/ros_ws/build/microxrcedds_agent' returned '0': /usr/bin/cmake --install /home/pi/ros_ws/build/microxrcedds_agent
+[316.709s] Level 1:colcon.colcon_core.environment:checking '/home/pi/ros_ws/install/microxrcedds_agent' for CMake module files
+[316.713s] Level 1:colcon.colcon_core.environment:checking '/home/pi/ros_ws/install/microxrcedds_agent' for CMake config files
+[316.723s] Level 1:colcon.colcon_core.shell:create_environment_hook('microxrcedds_agent', 'cmake_prefix_path')
+[316.724s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pi/ros_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/cmake_prefix_path.ps1'
+[316.735s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pi/ros_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/cmake_prefix_path.dsv'
+[316.740s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pi/ros_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/cmake_prefix_path.sh'
+[316.747s] Level 1:colcon.colcon_core.environment:checking '/home/pi/ros_ws/install/microxrcedds_agent/lib'
+[316.748s] Level 1:colcon.colcon_core.shell:create_environment_hook('microxrcedds_agent', 'ld_library_path_lib')
+[316.749s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pi/ros_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/ld_library_path_lib.ps1'
+[316.751s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pi/ros_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/ld_library_path_lib.dsv'
+[316.753s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pi/ros_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/ld_library_path_lib.sh'
+[316.755s] Level 1:colcon.colcon_core.environment:checking '/home/pi/ros_ws/install/microxrcedds_agent/bin'
+[316.755s] Level 1:colcon.colcon_core.shell:create_environment_hook('microxrcedds_agent', 'path')
+[316.756s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pi/ros_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/path.ps1'
+[316.758s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pi/ros_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/path.dsv'
+[316.760s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pi/ros_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/path.sh'
+[316.761s] Level 1:colcon.colcon_core.environment:checking '/home/pi/ros_ws/install/microxrcedds_agent/lib/pkgconfig/microxrcedds_agent.pc'
+[316.763s] Level 1:colcon.colcon_core.environment:checking '/home/pi/ros_ws/install/microxrcedds_agent/lib/python3.12/site-packages'
+[316.765s] Level 1:colcon.colcon_core.environment:checking '/home/pi/ros_ws/install/microxrcedds_agent/bin'
+[316.765s] Level 1:colcon.colcon_core.shell:create_environment_hook('microxrcedds_agent', 'pythonscriptspath')
+[316.766s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pi/ros_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/pythonscriptspath.ps1'
+[316.768s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/pi/ros_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/pythonscriptspath.dsv'
+[316.769s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/pi/ros_ws/install/microxrcedds_agent/share/microxrcedds_agent/hook/pythonscriptspath.sh'
+[316.772s] INFO:colcon.colcon_core.shell:Creating package script '/home/pi/ros_ws/install/microxrcedds_agent/share/microxrcedds_agent/package.ps1'
+[316.777s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/pi/ros_ws/install/microxrcedds_agent/share/microxrcedds_agent/package.dsv'
+[316.780s] INFO:colcon.colcon_core.shell:Creating package script '/home/pi/ros_ws/install/microxrcedds_agent/share/microxrcedds_agent/package.sh'
+[316.784s] INFO:colcon.colcon_core.shell:Creating package script '/home/pi/ros_ws/install/microxrcedds_agent/share/microxrcedds_agent/package.bash'
+[316.789s] INFO:colcon.colcon_core.shell:Creating package script '/home/pi/ros_ws/install/microxrcedds_agent/share/microxrcedds_agent/package.zsh'
+[316.794s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/pi/ros_ws/install/microxrcedds_agent/share/colcon-core/packages/microxrcedds_agent)
+[316.795s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[316.797s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[316.798s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[316.798s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[316.936s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[316.936s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[316.937s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[341.984s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.NoReply: Did not receive a reply. Possible causes include: the remote application did not send a reply, the message bus security policy blocked the reply, the reply timeout expired, or the network connection was broken.
+[341.985s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[341.987s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/pi/ros_ws/install/local_setup.ps1'
+[341.995s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/pi/ros_ws/install/_local_setup_util_ps1.py'
+[342.026s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/pi/ros_ws/install/setup.ps1'
+[342.034s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/pi/ros_ws/install/local_setup.sh'
+[342.038s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/pi/ros_ws/install/_local_setup_util_sh.py'
+[342.041s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/pi/ros_ws/install/setup.sh'
+[342.050s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/pi/ros_ws/install/local_setup.bash'
+[342.053s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/pi/ros_ws/install/setup.bash'
+[342.058s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/pi/ros_ws/install/local_setup.zsh'
+[342.063s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/pi/ros_ws/install/setup.zsh'

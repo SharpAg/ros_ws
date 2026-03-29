@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: rosclaw-discovery
+Version: 0.0.1
+Summary: ROS2 capability discovery node for RosClaw
+Maintainer: PlaiPin
+Maintainer-email: team@plaipin.com
+License: Apache-2.0

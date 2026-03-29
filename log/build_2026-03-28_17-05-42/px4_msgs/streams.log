@@ -1,0 +1,22 @@
+[0.253s] Invoking command in '/home/pi/ros_ws/build/px4_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/pi/ros_ws/src/px4_msgs -DCMAKE_INSTALL_PREFIX=/home/pi/ros_ws/install/px4_msgs
+[4.097s] -- The C compiler identification is GNU 13.3.0
+[6.290s] -- The CXX compiler identification is GNU 13.3.0
+[7.111s] -- Detecting C compiler ABI info
+[9.437s] -- Detecting C compiler ABI info - done
+[9.577s] -- Check for working C compiler: /usr/bin/cc - skipped
+[9.585s] -- Detecting C compile features
+[9.586s] -- Detecting C compile features - done
+[9.882s] -- Detecting CXX compiler ABI info
+[12.743s] -- Detecting CXX compiler ABI info - done
+[13.066s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[13.085s] -- Detecting CXX compile features
+[13.111s] -- Detecting CXX compile features - done
+[13.747s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[19.326s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[24.988s] -- Found builtin_interfaces: 2.0.3 (/opt/ros/jazzy/share/builtin_interfaces/cmake)
+[28.312s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[29.146s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[30.350s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[31.695s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[32.892s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[34.069s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)

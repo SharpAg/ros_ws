@@ -1,0 +1,21 @@
+[10.777s] Invoking command in '/home/pi/ros_ws/src/rosclaw/ros2_ws/src/rosclaw_discovery': PYTHONPATH=/home/pi/ros_ws/build/rosclaw_discovery/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_agent/lib/python3.12/site-packages:/home/pi/ros_ws/install/radar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../../build/rosclaw_discovery build --build-base /home/pi/ros_ws/build/rosclaw_discovery/build install --record /home/pi/ros_ws/build/rosclaw_discovery/install.log --single-version-externally-managed install_data
+[14.297s] running egg_info
+[14.588s] writing ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/PKG-INFO
+[14.590s] writing dependency_links to ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/dependency_links.txt
+[14.592s] writing entry points to ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/entry_points.txt
+[14.593s] writing requirements to ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/requires.txt
+[14.596s] writing top-level names to ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/top_level.txt
+[15.097s] reading manifest file '../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/SOURCES.txt'
+[15.106s] writing manifest file '../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/SOURCES.txt'
+[15.108s] running build
+[15.109s] running build_py
+[15.111s] running install
+[15.184s] running install_lib
+[15.454s] running install_data
+[15.456s] running install_egg_info
+[15.793s] removing '/home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages/rosclaw_discovery-0.0.1-py3.12.egg-info' (and everything under it)
+[15.797s] Copying ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info to /home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages/rosclaw_discovery-0.0.1-py3.12.egg-info
+[15.813s] running install_scripts
+[17.089s] Installing discovery_node script to /home/pi/ros_ws/install/rosclaw_discovery/lib/rosclaw_discovery
+[17.090s] writing list of installed files to '/home/pi/ros_ws/build/rosclaw_discovery/install.log'
+[17.245s] Invoked command in '/home/pi/ros_ws/src/rosclaw/ros2_ws/src/rosclaw_discovery' returned '0': PYTHONPATH=/home/pi/ros_ws/build/rosclaw_discovery/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_agent/lib/python3.12/site-packages:/home/pi/ros_ws/install/radar_pkg/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../../build/rosclaw_discovery build --build-base /home/pi/ros_ws/build/rosclaw_discovery/build install --record /home/pi/ros_ws/build/rosclaw_discovery/install.log --single-version-externally-managed install_data

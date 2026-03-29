@@ -1,0 +1,21 @@
+[8.057s] Invoking command in '/home/pi/ros_ws/src/rosclaw/ros2_ws/src/rosclaw_discovery': AMENT_PREFIX_PATH=/home/pi/ros_ws/install/rosclaw_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pi/ros_ws/install/rosclaw_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/pi/ros_ws/install/rosclaw_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pi/ros_ws/build/rosclaw_discovery/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../../build/rosclaw_discovery build --build-base /home/pi/ros_ws/build/rosclaw_discovery/build install --record /home/pi/ros_ws/build/rosclaw_discovery/install.log --single-version-externally-managed install_data
+[9.830s] running egg_info
+[9.929s] writing ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/PKG-INFO
+[9.930s] writing dependency_links to ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/dependency_links.txt
+[9.932s] writing entry points to ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/entry_points.txt
+[9.933s] writing requirements to ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/requires.txt
+[9.934s] writing top-level names to ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/top_level.txt
+[10.126s] reading manifest file '../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/SOURCES.txt'
+[10.130s] writing manifest file '../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info/SOURCES.txt'
+[10.131s] running build
+[10.131s] running build_py
+[10.132s] running install
+[10.161s] running install_lib
+[10.258s] running install_data
+[10.259s] running install_egg_info
+[10.359s] removing '/home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages/rosclaw_discovery-0.0.1-py3.12.egg-info' (and everything under it)
+[10.361s] Copying ../../../../../build/rosclaw_discovery/rosclaw_discovery.egg-info to /home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages/rosclaw_discovery-0.0.1-py3.12.egg-info
+[10.367s] running install_scripts
+[11.079s] Installing discovery_node script to /home/pi/ros_ws/install/rosclaw_discovery/lib/rosclaw_discovery
+[11.080s] writing list of installed files to '/home/pi/ros_ws/build/rosclaw_discovery/install.log'
+[11.230s] Invoked command in '/home/pi/ros_ws/src/rosclaw/ros2_ws/src/rosclaw_discovery' returned '0': AMENT_PREFIX_PATH=/home/pi/ros_ws/install/rosclaw_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pi/ros_ws/install/rosclaw_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/pi/ros_ws/install/rosclaw_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pi/ros_ws/build/rosclaw_discovery/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../../build/rosclaw_discovery build --build-base /home/pi/ros_ws/build/rosclaw_discovery/build install --record /home/pi/ros_ws/build/rosclaw_discovery/install.log --single-version-externally-managed install_data

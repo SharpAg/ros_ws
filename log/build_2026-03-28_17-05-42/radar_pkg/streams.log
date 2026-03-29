@@ -1,0 +1,17 @@
+[33.252s] Invoking command in '/home/pi/ros_ws/src/radar_pkg': PYTHONPATH=/home/pi/ros_ws/build/radar_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/ros_ws/install/radar_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/radar_pkg build --build-base /home/pi/ros_ws/build/radar_pkg/build install --record /home/pi/ros_ws/build/radar_pkg/install.log --single-version-externally-managed install_data
+[42.830s] running egg_info
+[43.608s] writing ../../build/radar_pkg/radar_pkg.egg-info/PKG-INFO
+[43.648s] writing dependency_links to ../../build/radar_pkg/radar_pkg.egg-info/dependency_links.txt
+[43.673s] writing entry points to ../../build/radar_pkg/radar_pkg.egg-info/entry_points.txt
+[43.688s] writing requirements to ../../build/radar_pkg/radar_pkg.egg-info/requires.txt
+[43.701s] writing top-level names to ../../build/radar_pkg/radar_pkg.egg-info/top_level.txt
+[45.524s] reading manifest file '../../build/radar_pkg/radar_pkg.egg-info/SOURCES.txt'
+[45.573s] writing manifest file '../../build/radar_pkg/radar_pkg.egg-info/SOURCES.txt'
+[45.577s] running build
+[45.583s] running install
+[45.892s] running install_data
+[45.920s] running install_egg_info
+[81.517s] removing '/home/pi/ros_ws/install/radar_pkg/lib/python3.12/site-packages/radar_pkg-0.0.0-py3.12.egg-info' (and everything under it)
+[83.512s] Copying ../../build/radar_pkg/radar_pkg.egg-info to /home/pi/ros_ws/install/radar_pkg/lib/python3.12/site-packages/radar_pkg-0.0.0-py3.12.egg-info
+[99.575s] running install_scripts
+[337.110s] interrupted

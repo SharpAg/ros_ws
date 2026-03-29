@@ -1,0 +1,26 @@
+[INFO] [1774762846.699129899] [radar_collision_warning_node]: 雷达防撞预警节点已启动，碰撞阈值: 10.0cm
+[INFO] [1774762879.284473544] [radar_collision_warning_node]: ✅ 安全，最近障碍物: 13.3cm
+[INFO] [1774762885.924337685] [radar_collision_warning_node]: ✅ 安全，最近障碍物: 13.4cm
+[INFO] [1774762888.004094102] [radar_collision_warning_node]: ✅ 安全，最近障碍物: 13.4cm
+[INFO] [1774762890.080452533] [radar_collision_warning_node]: ✅ 安全，最近障碍物: 13.2cm
+[INFO] [1774762892.135479655] [radar_collision_warning_node]: ✅ 安全，最近障碍物: 13.4cm
+[INFO] [1774762894.218353905] [radar_collision_warning_node]: ✅ 安全，最近障碍物: 13.4cm
+[INFO] [1774762896.301514969] [radar_collision_warning_node]: ✅ 安全，最近障碍物: 13.4cm
+[INFO] [1774762898.373442536] [radar_collision_warning_node]: ✅ 安全，最近障碍物: 13.4cm
+[WARN] [1774762900.441934787] [radar_collision_warning_node]: ⚠️ 碰撞危险！距离: 7.1cm (< 10.0cm)
+[WARN] [1774762902.507862367] [radar_collision_warning_node]: ⚠️ 碰撞危险！距离: 5.3cm (< 10.0cm)
+[WARN] [1774762904.574299535] [radar_collision_warning_node]: ⚠️ 碰撞危险！距离: 4.5cm (< 10.0cm)
+[WARN] [1774762906.635422027] [radar_collision_warning_node]: ⚠️ 碰撞危险！距离: 4.0cm (< 10.0cm)
+[WARN] [1774762908.693403197] [radar_collision_warning_node]: ⚠️ 碰撞危险！距离: 6.8cm (< 10.0cm)
+[INFO] [1774762910.763310900] [radar_collision_warning_node]: ✅ 安全，最近障碍物: 13.2cm
+[INFO] [1774762912.832279821] [radar_collision_warning_node]: ✅ 安全，最近障碍物: 13.3cm
+[INFO] [1774762914.889974730] [radar_collision_warning_node]: ✅ 安全，最近障碍物: 13.2cm
+[WARN] [1774762916.956463100] [radar_collision_warning_node]: ⚠️ 碰撞危险！距离: 4.4cm (< 10.0cm)
+[INFO] [1774762919.014939269] [radar_collision_warning_node]: ✅ 安全，最近障碍物: 13.2cm
+[WARN] [1774762921.082673018] [radar_collision_warning_node]: ⚠️ 碰撞危险！距离: 6.2cm (< 10.0cm)
+[INFO] [1774762923.157673174] [radar_collision_warning_node]: ✅ 安全，最近障碍物: 13.3cm
+[INFO] [1774762925.211943088] [radar_collision_warning_node]: ✅ 安全，最近障碍物: 13.2cm
+[INFO] [1774762927.282065032] [radar_collision_warning_node]: ✅ 安全，最近障碍物: 13.3cm
+[INFO] [1774762929.349337243] [radar_collision_warning_node]: ✅ 安全，最近障碍物: 13.3cm
+[INFO] [1774762931.409004817] [radar_collision_warning_node]: ✅ 安全，最近障碍物: 13.2cm
+[INFO] [1774762933.467431415] [radar_collision_warning_node]: ✅ 安全，最近障碍物: 13.3cm
