@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: px4-smart-control
+Version: 0.1.0
+Summary: PX4 智能控制节点 - 支持防撞的自然语言飞行控制
+Maintainer: OpenClaw User
+Maintainer-email: user@example.com
+License: MIT

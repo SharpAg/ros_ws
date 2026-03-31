@@ -1,0 +1,108 @@
+[0.000000] (-) TimerEvent: {}
+[0.001699] (-) JobUnselected: {'identifier': 'ldlidar'}
+[0.002735] (-) JobUnselected: {'identifier': 'microxrcedds_agent'}
+[0.002981] (-) JobUnselected: {'identifier': 'px4_msgs'}
+[0.003078] (-) JobUnselected: {'identifier': 'px4_ros_com'}
+[0.003161] (-) JobUnselected: {'identifier': 'radar_pkg'}
+[0.003243] (-) JobUnselected: {'identifier': 'rosclaw_agent'}
+[0.003320] (-) JobUnselected: {'identifier': 'rosclaw_discovery'}
+[0.003398] (-) JobUnselected: {'identifier': 'rosclaw_msgs'}
+[0.003486] (px4_smart_control) JobQueued: {'identifier': 'px4_smart_control', 'dependencies': OrderedDict({'px4_msgs': '/home/pi/ros_ws/install/px4_msgs'})}
+[0.003596] (px4_smart_control) JobStarted: {'identifier': 'px4_smart_control'}
+[0.099178] (-) TimerEvent: {}
+[0.199840] (-) TimerEvent: {}
+[0.300491] (-) TimerEvent: {}
+[0.401078] (-) TimerEvent: {}
+[0.501675] (-) TimerEvent: {}
+[0.602349] (-) TimerEvent: {}
+[0.702944] (-) TimerEvent: {}
+[0.803486] (-) TimerEvent: {}
+[0.904014] (-) TimerEvent: {}
+[1.004546] (-) TimerEvent: {}
+[1.105255] (-) TimerEvent: {}
+[1.206103] (-) TimerEvent: {}
+[1.306880] (-) TimerEvent: {}
+[1.407518] (-) TimerEvent: {}
+[1.508075] (-) TimerEvent: {}
+[1.608713] (-) TimerEvent: {}
+[1.709359] (-) TimerEvent: {}
+[1.809979] (-) TimerEvent: {}
+[1.910538] (-) TimerEvent: {}
+[2.011113] (-) TimerEvent: {}
+[2.111652] (-) TimerEvent: {}
+[2.212278] (-) TimerEvent: {}
+[2.312827] (-) TimerEvent: {}
+[2.413414] (-) TimerEvent: {}
+[2.514009] (-) TimerEvent: {}
+[2.614584] (-) TimerEvent: {}
+[2.715201] (-) TimerEvent: {}
+[2.815751] (-) TimerEvent: {}
+[2.916332] (-) TimerEvent: {}
+[3.016878] (-) TimerEvent: {}
+[3.117519] (-) TimerEvent: {}
+[3.218106] (-) TimerEvent: {}
+[3.318635] (-) TimerEvent: {}
+[3.419204] (-) TimerEvent: {}
+[3.519721] (-) TimerEvent: {}
+[3.620316] (-) TimerEvent: {}
+[3.720874] (-) TimerEvent: {}
+[3.821462] (-) TimerEvent: {}
+[3.922058] (-) TimerEvent: {}
+[4.022595] (-) TimerEvent: {}
+[4.123298] (-) TimerEvent: {}
+[4.224553] (-) TimerEvent: {}
+[4.244641] (px4_smart_control) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/pi/ros_ws/build/px4_smart_control/build', '--no-deps', 'symlink_data'], 'cwd': '/home/pi/ros_ws/build/px4_smart_control', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'pi', 'SSH_CLIENT': '192.168.137.1 9577 22', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/pi/ros_ws/install/px4_msgs/lib:/home/pi/ros_ws/install/rosclaw_msgs/lib:/home/pi/ros_ws/install/px4_ros_com/lib:/home/pi/ros_ws/install/microxrcedds_agent/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/pi', 'OLDPWD': '/home/pi', 'SSH_TTY': '/dev/pts/1', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/pi/ros_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'pi', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm', 'XDG_SESSION_ID': '4', 'PATH': '/home/pi/ros_ws/install/microxrcedds_agent/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': 'localhost:11.0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/pi/ros_ws/install/rosclaw_discovery:/home/pi/ros_ws/install/rosclaw_msgs:/home/pi/ros_ws/install/rosclaw_agent:/home/pi/ros_ws/install/radar_pkg:/home/pi/ros_ws/install/px4_ros_com:/home/pi/ros_ws/install/px4_msgs:/home/pi/ros_ws/install/ldlidar:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/pi/ros_ws/build/px4_smart_control', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.137.1 9577 192.168.137.100 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/pi/ros_ws/build/px4_smart_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/ros_ws/install/px4_smart_control/lib/python3.12/site-packages:/home/pi/ros_ws/install/px4_msgs/lib/python3.12/site-packages:/home/pi/ros_ws/build/px4_smart_control:/home/pi/ros_ws/install/rosclaw_discovery/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages:/home/pi/ros_ws/install/rosclaw_agent/lib/python3.12/site-packages:/home/pi/ros_ws/install/radar_pkg/lib/python3.12/site-packages:/home/pi/ros_ws/install/px4_smart_control/lib/python3.12/site-packages:/home/pi/ros_ws/install/px4_ros_com/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/pi/ros_ws/install/px4_msgs:/home/pi/ros_ws/install/rosclaw_msgs:/home/pi/ros_ws/install/px4_ros_com:/home/pi/ros_ws/install/microxrcedds_agent:/home/pi/ros_ws/install/ldlidar:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[4.324689] (-) TimerEvent: {}
+[4.425353] (-) TimerEvent: {}
+[4.525978] (-) TimerEvent: {}
+[4.626647] (-) TimerEvent: {}
+[4.727431] (-) TimerEvent: {}
+[4.828012] (-) TimerEvent: {}
+[4.928579] (-) TimerEvent: {}
+[5.029180] (-) TimerEvent: {}
+[5.129747] (-) TimerEvent: {}
+[5.230364] (-) TimerEvent: {}
+[5.330958] (-) TimerEvent: {}
+[5.431485] (-) TimerEvent: {}
+[5.532004] (-) TimerEvent: {}
+[5.632529] (-) TimerEvent: {}
+[5.733113] (-) TimerEvent: {}
+[5.833672] (-) TimerEvent: {}
+[5.934293] (-) TimerEvent: {}
+[6.030858] (px4_smart_control) StdoutLine: {'line': b'running develop\n'}
+[6.034438] (-) TimerEvent: {}
+[6.135014] (-) TimerEvent: {}
+[6.235574] (-) TimerEvent: {}
+[6.336205] (-) TimerEvent: {}
+[6.436734] (-) TimerEvent: {}
+[6.537345] (-) TimerEvent: {}
+[6.637882] (-) TimerEvent: {}
+[6.738529] (-) TimerEvent: {}
+[6.839243] (-) TimerEvent: {}
+[6.939790] (-) TimerEvent: {}
+[7.040388] (-) TimerEvent: {}
+[7.140971] (-) TimerEvent: {}
+[7.206344] (px4_smart_control) StdoutLine: {'line': b'running egg_info\n'}
+[7.241111] (-) TimerEvent: {}
+[7.302538] (px4_smart_control) StdoutLine: {'line': b'writing px4_smart_control.egg-info/PKG-INFO\n'}
+[7.303737] (px4_smart_control) StdoutLine: {'line': b'writing dependency_links to px4_smart_control.egg-info/dependency_links.txt\n'}
+[7.308683] (px4_smart_control) StdoutLine: {'line': b'writing entry points to px4_smart_control.egg-info/entry_points.txt\n'}
+[7.309661] (px4_smart_control) StdoutLine: {'line': b'writing requirements to px4_smart_control.egg-info/requires.txt\n'}
+[7.310476] (px4_smart_control) StdoutLine: {'line': b'writing top-level names to px4_smart_control.egg-info/top_level.txt\n'}
+[7.341255] (-) TimerEvent: {}
+[7.441804] (-) TimerEvent: {}
+[7.512571] (px4_smart_control) StdoutLine: {'line': b"reading manifest file 'px4_smart_control.egg-info/SOURCES.txt'\n"}
+[7.516647] (px4_smart_control) StdoutLine: {'line': b"writing manifest file 'px4_smart_control.egg-info/SOURCES.txt'\n"}
+[7.541982] (-) TimerEvent: {}
+[7.621835] (px4_smart_control) StdoutLine: {'line': b'running build_ext\n'}
+[7.622639] (px4_smart_control) StdoutLine: {'line': b'Creating /home/pi/ros_ws/install/px4_smart_control/lib/python3.12/site-packages/px4-smart-control.egg-link (link to .)\n'}
+[7.625623] (px4_smart_control) StdoutLine: {'line': b'Installing smart_control script to /home/pi/ros_ws/install/px4_smart_control/lib/px4_smart_control\n'}
+[7.626999] (px4_smart_control) StdoutLine: {'line': b'\n'}
+[7.627551] (px4_smart_control) StdoutLine: {'line': b'Installed /home/pi/ros_ws/build/px4_smart_control\n'}
+[7.628084] (px4_smart_control) StdoutLine: {'line': b'running symlink_data\n'}
+[7.642267] (-) TimerEvent: {}
+[7.743166] (-) TimerEvent: {}
+[7.798265] (px4_smart_control) CommandEnded: {'returncode': 0}
+[7.844246] (-) TimerEvent: {}
+[7.856808] (px4_smart_control) JobEnded: {'identifier': 'px4_smart_control', 'rc': 0}
+[7.860351] (-) EventReactorShutdown: {}

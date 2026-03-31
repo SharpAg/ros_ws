@@ -1,0 +1,186 @@
+[1.263s] Invoking command in '/home/pi/ros_ws/build/rosclaw_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/pi/ros_ws/build/rosclaw_msgs -- -j4 -l4
+[2.176s] [  2%] Built target rosclaw_msgs__rosidl_generator_type_description
+[2.409s] [  4%] Built target rosclaw_msgs__cpp
+[2.421s] [  4%] Built target ament_cmake_python_copy_rosclaw_msgs
+[2.443s] [ 22%] Built target rosclaw_msgs__rosidl_generator_c
+[2.792s] [ 31%] Built target rosclaw_msgs__rosidl_typesupport_fastrtps_cpp
+[2.828s] [ 40%] Built target rosclaw_msgs__rosidl_typesupport_cpp
+[2.865s] [ 50%] Built target rosclaw_msgs__rosidl_typesupport_introspection_c
+[3.184s] [ 59%] Built target rosclaw_msgs__rosidl_typesupport_c
+[3.241s] [ 68%] Built target rosclaw_msgs__rosidl_typesupport_introspection_cpp
+[3.281s] [ 77%] Built target rosclaw_msgs__rosidl_typesupport_fastrtps_c
+[3.504s] [ 77%] Built target rosclaw_msgs
+[3.957s] [ 79%] Built target rosclaw_msgs__py
+[4.143s] [ 86%] Built target rosclaw_msgs__rosidl_generator_py
+[4.537s] [ 90%] Built target rosclaw_msgs_s__rosidl_typesupport_introspection_c
+[4.553s] [ 95%] Built target rosclaw_msgs_s__rosidl_typesupport_fastrtps_c
+[4.583s] [100%] Built target rosclaw_msgs_s__rosidl_typesupport_c
+[5.557s] running egg_info
+[5.872s] writing rosclaw_msgs.egg-info/PKG-INFO
+[5.875s] writing dependency_links to rosclaw_msgs.egg-info/dependency_links.txt
+[5.881s] writing top-level names to rosclaw_msgs.egg-info/top_level.txt
+[7.043s] reading manifest file 'rosclaw_msgs.egg-info/SOURCES.txt'
+[7.050s] writing manifest file 'rosclaw_msgs.egg-info/SOURCES.txt'
+[7.449s] [100%] Built target ament_cmake_python_build_rosclaw_msgs_egg
+[8.509s] Invoked command in '/home/pi/ros_ws/build/rosclaw_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/pi/ros_ws/build/rosclaw_msgs -- -j4 -l4
+[8.520s] Invoking command in '/home/pi/ros_ws/build/rosclaw_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/pi/ros_ws/build/rosclaw_msgs
+[8.613s] -- Install configuration: "Release"
+[8.616s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/ament_index/resource_index/rosidl_interfaces/rosclaw_msgs
+[8.619s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/msg/CapabilityManifest.json
+[8.625s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/srv/GetCapabilities.json
+[8.627s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs
+[8.631s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg
+[8.632s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/capability_manifest.h
+[8.635s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail
+[8.638s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__description.c
+[8.639s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__struct.h
+[8.647s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__functions.h
+[8.648s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__type_support.h
+[8.652s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__functions.c
+[8.654s] -- Installing: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__type_support.c
+[8.660s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/rosidl_generator_c__visibility_control.h
+[8.661s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv
+[8.662s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail
+[8.671s] -- Installing: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__type_support.c
+[8.674s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__functions.c
+[8.679s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__description.c
+[8.682s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__struct.h
+[8.690s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__functions.h
+[8.695s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__type_support.h
+[8.700s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/get_capabilities.h
+[8.704s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/environment/library_path.sh
+[8.707s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/environment/library_path.dsv
+[8.716s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/librosclaw_msgs__rosidl_generator_c.so
+[8.722s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs
+[8.724s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg
+[8.731s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail
+[8.735s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__rosidl_typesupport_fastrtps_c.h
+[8.738s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[8.742s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv
+[8.746s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail
+[8.751s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__rosidl_typesupport_fastrtps_c.h
+[8.758s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/librosclaw_msgs__rosidl_typesupport_fastrtps_c.so
+[8.759s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs
+[8.761s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg
+[8.767s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[8.770s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail
+[8.773s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__builder.hpp
+[8.775s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__struct.hpp
+[8.777s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__traits.hpp
+[8.778s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__type_support.hpp
+[8.781s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/capability_manifest.hpp
+[8.784s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv
+[8.786s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail
+[8.788s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__builder.hpp
+[8.790s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__type_support.hpp
+[8.792s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__struct.hpp
+[8.800s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__traits.hpp
+[8.802s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/get_capabilities.hpp
+[8.809s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs
+[8.814s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg
+[8.815s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[8.821s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail
+[8.822s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/dds_fastrtps
+[8.825s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__rosidl_typesupport_fastrtps_cpp.hpp
+[8.828s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv
+[8.831s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail
+[8.836s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/dds_fastrtps
+[8.840s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__rosidl_typesupport_fastrtps_cpp.hpp
+[8.842s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/librosclaw_msgs__rosidl_typesupport_fastrtps_cpp.so
+[8.844s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs
+[8.850s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg
+[8.853s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[8.855s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail
+[8.862s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__rosidl_typesupport_introspection_c.h
+[8.863s] -- Installing: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__type_support.c
+[8.866s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv
+[8.874s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail
+[8.877s] -- Installing: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__type_support.c
+[8.881s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__rosidl_typesupport_introspection_c.h
+[8.887s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/librosclaw_msgs__rosidl_typesupport_introspection_c.so
+[8.892s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/librosclaw_msgs__rosidl_typesupport_c.so
+[8.894s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs
+[8.897s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg
+[8.899s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail
+[8.900s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__type_support.cpp
+[8.901s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/msg/detail/capability_manifest__rosidl_typesupport_introspection_cpp.hpp
+[8.903s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv
+[8.904s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail
+[8.905s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__type_support.cpp
+[8.907s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/include/rosclaw_msgs/rosclaw_msgs/srv/detail/get_capabilities__rosidl_typesupport_introspection_cpp.hpp
+[8.909s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/librosclaw_msgs__rosidl_typesupport_introspection_cpp.so
+[8.910s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/librosclaw_msgs__rosidl_typesupport_cpp.so
+[8.912s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/environment/pythonpath.sh
+[8.913s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/environment/pythonpath.dsv
+[8.915s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs-0.0.1-py3.12.egg-info
+[8.917s] -- Installing: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs-0.0.1-py3.12.egg-info/dependency_links.txt
+[8.918s] -- Installing: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs-0.0.1-py3.12.egg-info/SOURCES.txt
+[8.920s] -- Installing: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs-0.0.1-py3.12.egg-info/top_level.txt
+[8.921s] -- Installing: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs-0.0.1-py3.12.egg-info/PKG-INFO
+[8.923s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs
+[8.924s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/msg
+[8.925s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/msg/_capability_manifest.py
+[8.927s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/msg/_capability_manifest_s.c
+[8.929s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/msg/__init__.py
+[8.931s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/srv
+[8.932s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/srv/_get_capabilities.py
+[8.934s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/srv/_get_capabilities_s.c
+[8.935s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/srv/__init__.py
+[8.937s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/rosclaw_msgs_s__rosidl_typesupport_c.so
+[8.938s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/__init__.py
+[8.940s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/_rosclaw_msgs_s.ep.rosidl_typesupport_c.c
+[8.942s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/_rosclaw_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[8.943s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/rosclaw_msgs_s__rosidl_typesupport_fastrtps_c.so
+[8.944s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/_rosclaw_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[8.946s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/rosclaw_msgs_s__rosidl_typesupport_introspection_c.so
+[9.110s] Listing '/home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs'...
+[9.115s] Listing '/home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/msg'...
+[9.122s] Listing '/home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/srv'...
+[9.170s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/rosclaw_msgs_s__rosidl_typesupport_fastrtps_c.so
+[9.182s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/rosclaw_msgs_s__rosidl_typesupport_introspection_c.so
+[9.183s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/python3.12/site-packages/rosclaw_msgs/rosclaw_msgs_s__rosidl_typesupport_c.so
+[9.186s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/lib/librosclaw_msgs__rosidl_generator_py.so
+[9.192s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/msg/CapabilityManifest.idl
+[9.198s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/srv/GetCapabilities.idl
+[9.200s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/msg/CapabilityManifest.msg
+[9.206s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/srv/GetCapabilities.srv
+[9.208s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/ament_index/resource_index/package_run_dependencies/rosclaw_msgs
+[9.209s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/ament_index/resource_index/parent_prefix_path/rosclaw_msgs
+[9.210s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/environment/ament_prefix_path.sh
+[9.212s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/environment/ament_prefix_path.dsv
+[9.213s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/environment/path.sh
+[9.215s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/environment/path.dsv
+[9.217s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/local_setup.bash
+[9.219s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/local_setup.sh
+[9.221s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/local_setup.zsh
+[9.223s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/local_setup.dsv
+[9.226s] -- Installing: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/package.dsv
+[9.227s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/ament_index/resource_index/packages/rosclaw_msgs
+[9.229s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/export_rosclaw_msgs__rosidl_generator_cExport.cmake
+[9.231s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/export_rosclaw_msgs__rosidl_generator_cExport-release.cmake
+[9.232s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/export_rosclaw_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[9.233s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/export_rosclaw_msgs__rosidl_typesupport_fastrtps_cExport-release.cmake
+[9.236s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/export_rosclaw_msgs__rosidl_generator_cppExport.cmake
+[9.237s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/export_rosclaw_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[9.239s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/export_rosclaw_msgs__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[9.241s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosclaw_msgs__rosidl_typesupport_introspection_cExport.cmake
+[9.242s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosclaw_msgs__rosidl_typesupport_introspection_cExport-release.cmake
+[9.245s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosclaw_msgs__rosidl_typesupport_cExport.cmake
+[9.247s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosclaw_msgs__rosidl_typesupport_cExport-release.cmake
+[9.252s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosclaw_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[9.253s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosclaw_msgs__rosidl_typesupport_introspection_cppExport-release.cmake
+[9.255s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosclaw_msgs__rosidl_typesupport_cppExport.cmake
+[9.257s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosclaw_msgs__rosidl_typesupport_cppExport-release.cmake
+[9.261s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/export_rosclaw_msgs__rosidl_generator_pyExport.cmake
+[9.263s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/export_rosclaw_msgs__rosidl_generator_pyExport-release.cmake
+[9.265s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosidl_cmake-extras.cmake
+[9.268s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[9.270s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[9.271s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[9.275s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[9.277s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[9.278s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[9.282s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosclaw_msgsConfig.cmake
+[9.283s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/cmake/rosclaw_msgsConfig-version.cmake
+[9.289s] -- Up-to-date: /home/pi/ros_ws/install/rosclaw_msgs/share/rosclaw_msgs/package.xml
+[9.295s] Invoked command in '/home/pi/ros_ws/build/rosclaw_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/pi/ros_ws/build/rosclaw_msgs

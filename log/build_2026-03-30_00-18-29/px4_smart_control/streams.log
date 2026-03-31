@@ -1,0 +1,17 @@
+[4.076s] Invoking command in '/home/pi/ros_ws/build/px4_smart_control': AMENT_PREFIX_PATH=/home/pi/ros_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pi/ros_ws/install/px4_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/pi/ros_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pi/ros_ws/build/px4_smart_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/ros_ws/install/px4_smart_control/lib/python3.12/site-packages:/home/pi/ros_ws/install/px4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pi/ros_ws/build/px4_smart_control/build --no-deps symlink_data
+[5.770s] running develop
+[6.899s] running egg_info
+[6.995s] writing px4_smart_control.egg-info/PKG-INFO
+[6.997s] writing dependency_links to px4_smart_control.egg-info/dependency_links.txt
+[7.001s] writing entry points to px4_smart_control.egg-info/entry_points.txt
+[7.002s] writing requirements to px4_smart_control.egg-info/requires.txt
+[7.003s] writing top-level names to px4_smart_control.egg-info/top_level.txt
+[7.198s] reading manifest file 'px4_smart_control.egg-info/SOURCES.txt'
+[7.202s] writing manifest file 'px4_smart_control.egg-info/SOURCES.txt'
+[7.304s] running build_ext
+[7.305s] Creating /home/pi/ros_ws/install/px4_smart_control/lib/python3.12/site-packages/px4-smart-control.egg-link (link to .)
+[7.308s] Installing smart_control script to /home/pi/ros_ws/install/px4_smart_control/lib/px4_smart_control
+[7.309s] 
+[7.310s] Installed /home/pi/ros_ws/build/px4_smart_control
+[7.311s] running symlink_data
+[7.474s] Invoked command in '/home/pi/ros_ws/build/px4_smart_control' returned '0': AMENT_PREFIX_PATH=/home/pi/ros_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/pi/ros_ws/install/px4_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/pi/ros_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/pi/ros_ws/build/px4_smart_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/pi/ros_ws/install/px4_smart_control/lib/python3.12/site-packages:/home/pi/ros_ws/install/px4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/pi/ros_ws/build/px4_smart_control/build --no-deps symlink_data

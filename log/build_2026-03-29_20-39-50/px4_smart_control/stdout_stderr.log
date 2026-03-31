@@ -1,0 +1,37 @@
+running egg_info
+creating ../../build/px4_smart_control/px4_smart_control.egg-info
+writing ../../build/px4_smart_control/px4_smart_control.egg-info/PKG-INFO
+writing dependency_links to ../../build/px4_smart_control/px4_smart_control.egg-info/dependency_links.txt
+writing entry points to ../../build/px4_smart_control/px4_smart_control.egg-info/entry_points.txt
+writing requirements to ../../build/px4_smart_control/px4_smart_control.egg-info/requires.txt
+writing top-level names to ../../build/px4_smart_control/px4_smart_control.egg-info/top_level.txt
+writing manifest file '../../build/px4_smart_control/px4_smart_control.egg-info/SOURCES.txt'
+reading manifest file '../../build/px4_smart_control/px4_smart_control.egg-info/SOURCES.txt'
+writing manifest file '../../build/px4_smart_control/px4_smart_control.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/pi/ros_ws/build/px4_smart_control/build
+creating /home/pi/ros_ws/build/px4_smart_control/build/lib
+creating /home/pi/ros_ws/build/px4_smart_control/build/lib/px4_smart_control
+copying px4_smart_control/__init__.py -> /home/pi/ros_ws/build/px4_smart_control/build/lib/px4_smart_control
+copying px4_smart_control/smart_control_node.py -> /home/pi/ros_ws/build/px4_smart_control/build/lib/px4_smart_control
+running install
+running install_lib
+creating /home/pi/ros_ws/install/px4_smart_control/lib/python3.12/site-packages/px4_smart_control
+copying /home/pi/ros_ws/build/px4_smart_control/build/lib/px4_smart_control/__init__.py -> /home/pi/ros_ws/install/px4_smart_control/lib/python3.12/site-packages/px4_smart_control
+copying /home/pi/ros_ws/build/px4_smart_control/build/lib/px4_smart_control/smart_control_node.py -> /home/pi/ros_ws/install/px4_smart_control/lib/python3.12/site-packages/px4_smart_control
+byte-compiling /home/pi/ros_ws/install/px4_smart_control/lib/python3.12/site-packages/px4_smart_control/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/pi/ros_ws/install/px4_smart_control/lib/python3.12/site-packages/px4_smart_control/smart_control_node.py to smart_control_node.cpython-312.pyc
+running install_data
+creating /home/pi/ros_ws/install/px4_smart_control/share
+creating /home/pi/ros_ws/install/px4_smart_control/share/ament_index
+creating /home/pi/ros_ws/install/px4_smart_control/share/ament_index/resource_index
+creating /home/pi/ros_ws/install/px4_smart_control/share/ament_index/resource_index/packages
+copying resource/px4_smart_control -> /home/pi/ros_ws/install/px4_smart_control/share/ament_index/resource_index/packages
+creating /home/pi/ros_ws/install/px4_smart_control/share/px4_smart_control
+copying package.xml -> /home/pi/ros_ws/install/px4_smart_control/share/px4_smart_control
+running install_egg_info
+Copying ../../build/px4_smart_control/px4_smart_control.egg-info to /home/pi/ros_ws/install/px4_smart_control/lib/python3.12/site-packages/px4_smart_control-0.1.0-py3.12.egg-info
+running install_scripts
+Installing smart_control_node script to /home/pi/ros_ws/install/px4_smart_control/lib/px4_smart_control
+writing list of installed files to '/home/pi/ros_ws/build/px4_smart_control/install.log'

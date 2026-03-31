@@ -1,0 +1,1 @@
+/home/pi/ros_ws/src/px4_smart_control/setup.py
